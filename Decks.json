@@ -1,9 +1,9 @@
 {
-  "title": "Welcome to Siege",
-  "id": "62a4fb1a-1621-4cd5-ab0a-ee8a0927537e",
+  "title": "Tutorial",
+  "id": "d3506b00-9e61-45a7-9107-5c72bc371bc4",
   "cardCount": 15,
-  "createdAt": "2026-09-24T21:25:05.402Z",
-  "lastModifiedAt": "2026-10-13T18:03:47.134Z",
+  "createdAt": "2026-09-14T18:33:02.592Z",
+  "lastModifiedAt": "2026-12-02T21:03:18.743Z",
   "game": "Blood and Salt: Siege",
   "format": [
     "Constructed"
@@ -17,59 +17,59 @@
     "Mercenary": [
       {
         "count": 1,
-        "id": "WTS001"
+        "id": "TUT001"
       },
       {
         "count": 1,
-        "id": "WTS006"
+        "id": "TUT002"
       },
       {
         "count": 1,
-        "id": "WTS008"
+        "id": "TUT003"
       },
       {
         "count": 1,
-        "id": "WTS014"
+        "id": "TUT004"
       },
       {
         "count": 1,
-        "id": "WTS024"
+        "id": "TUT005"
       }
     ],
     "Asset": [
-      {
-        "count": 1,
-        "id": "WTS031"
-      },
-      {
-        "count": 2,
-        "id": "WTS027"
-      },
       {
         "count": 2,
         "id": "WTS034"
       },
       {
         "count": 1,
-        "id": "WTS033"
+        "id": "WTS025"
       },
       {
         "count": 1,
-        "id": "WTS037"
+        "id": "WTS027"
       },
       {
         "count": 1,
-        "id": "WTS036"
+        "id": "WTS035"
+      },
+      {
+        "count": 1,
+        "id": "WTS031"
+      },
+      {
+        "count": 1,
+        "id": "WTS028"
+      },
+      {
+        "count": 1,
+        "id": "WTS030"
       }
     ],
     "Map": [
       {
-        "count": 1,
-        "id": "WTS041"
-      },
-      {
-        "count": 1,
-        "id": "WTS039"
+        "count": 2,
+        "id": "TUT006"
       }
     ]
   }
