@@ -1638,7 +1638,7 @@
         "firepower": 1,
         "armor": 3,
         "speed": 1,
-        "image": "https://github.com/gagebacon/Blood-and-Salt-Siege_Public-Domain/blob/88064543845d20008db5c9bdb14aeb08563f570a/Card%20Gallery/_Tutorial%20Merc_Grunt_Breacher.png",
+        "image": "https://raw.githubusercontent.com/gagebacon/Blood-and-Salt-Siege_Public-Domain/refs/heads/main/Card%20Gallery/_Tutorial%20Merc_Grunt_Breacher.png",
         "isHorizontal": false
       }
     },
@@ -1667,7 +1667,7 @@
         "firepower": 1,
         "armor": 3,
         "speed": 1,
-        "image": "https://github.com/gagebacon/Blood-and-Salt-Siege_Public-Domain/blob/88064543845d20008db5c9bdb14aeb08563f570a/Card%20Gallery/_Tutorial%20Merc_Grunt_Anchor.png",
+        "image": "https://raw.githubusercontent.com/gagebacon/Blood-and-Salt-Siege_Public-Domain/refs/heads/main/Card%20Gallery/_Tutorial%20Merc_Grunt_Anchor.png",
         "isHorizontal": false
       }
     },
@@ -1696,7 +1696,7 @@
         "firepower": 2,
         "armor": 2,
         "speed": 2,
-        "image": "https://github.com/gagebacon/Blood-and-Salt-Siege_Public-Domain/blob/88064543845d20008db5c9bdb14aeb08563f570a/Card%20Gallery/_Tutorial%20Merc_Grunt_Fragger.png",
+        "image": "https://raw.githubusercontent.com/gagebacon/Blood-and-Salt-Siege_Public-Domain/refs/heads/main/Card%20Gallery/_Tutorial%20Merc_Grunt_Fragger.png",
         "isHorizontal": false
       }
     },
@@ -1725,7 +1725,7 @@
         "firepower": 3,
         "armor": 1,
         "speed": 3,
-        "image": "https://github.com/gagebacon/Blood-and-Salt-Siege_Public-Domain/blob/88064543845d20008db5c9bdb14aeb08563f570a/Card%20Gallery/_Tutorial%20Merc_Grunt_Roamer.png",
+        "image": "https://raw.githubusercontent.com/gagebacon/Blood-and-Salt-Siege_Public-Domain/refs/heads/main/Card%20Gallery/_Tutorial%20Merc_Grunt_Roamer.png",
         "isHorizontal": false
       }
     },
@@ -1754,7 +1754,7 @@
         "firepower": 2,
         "armor": 2,
         "speed": 2,
-        "image": "https://github.com/gagebacon/Blood-and-Salt-Siege_Public-Domain/blob/88064543845d20008db5c9bdb14aeb08563f570a/Card%20Gallery/_Tutorial%20Merc_Grunt_Support.png",
+        "image": "https://raw.githubusercontent.com/gagebacon/Blood-and-Salt-Siege_Public-Domain/refs/heads/main/Card%20Gallery/_Tutorial%20Merc_Grunt_Support.png",
         "isHorizontal": false
       }
     },
@@ -1782,7 +1782,7 @@
         "type": "Map",
         "softwalls": 5,
         "reinforcedwalls": 1,
-        "image": "https://github.com/gagebacon/Blood-and-Salt-Siege_Public-Domain/blob/88064543845d20008db5c9bdb14aeb08563f570a/Card%20Gallery/_Tutorial%20Map_Training%20Grounds.png",
+        "image": "https://raw.githubusercontent.com/gagebacon/Blood-and-Salt-Siege_Public-Domain/refs/heads/main/Card%20Gallery/_Tutorial%20Map_Training%20Grounds.png",
         "isHorizontal": true
       },
       "back": {
