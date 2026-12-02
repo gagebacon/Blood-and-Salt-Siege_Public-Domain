@@ -1632,7 +1632,7 @@
     "id": "TUT001",
     "face": {
       "front": {
-        "name": "Grunt",
+        "name": "Breacher Grunt",
         "type": "Mercenary",
         "class": "Breacher",
         "firepower": 1,
@@ -1642,7 +1642,7 @@
         "isHorizontal": false
       }
     },
-    "name": "Grunt",
+    "name": "Breacher Grunt",
     "type": "Mercenary",
     "class": "Breacher",
     "firepower": 1,
@@ -1661,7 +1661,7 @@
     "id": "TUT002",
     "face": {
       "front": {
-        "name": "Grunt",
+        "name": "Anchor Grunt",
         "type": "Mercenary",
         "class": "Anchor",
         "firepower": 1,
@@ -1671,7 +1671,7 @@
         "isHorizontal": false
       }
     },
-    "name": "Grunt",
+    "name": "Anchor Grunt",
     "type": "Mercenary",
     "class": "Anchor",
     "firepower": 1,
@@ -1690,7 +1690,7 @@
     "id": "TUT003",
     "face": {
       "front": {
-        "name": "Grunt",
+        "name": "Fragger Grunt",
         "type": "Mercenary",
         "class": "Fragger",
         "firepower": 2,
@@ -1700,7 +1700,7 @@
         "isHorizontal": false
       }
     },
-    "name": "Grunt",
+    "name": "Fragger Grunt",
     "type": "Mercenary",
     "class": "Fragger",
     "firepower": 2,
@@ -1719,7 +1719,7 @@
     "id": "TUT004",
     "face": {
       "front": {
-        "name": "Grunt",
+        "name": "Roamer Grunt",
         "type": "Mercenary",
         "class": "Roamer",
         "firepower": 3,
@@ -1729,7 +1729,7 @@
         "isHorizontal": false
       }
     },
-    "name": "Grunt",
+    "name": "Roamer Grunt",
     "type": "Mercenary",
     "class": "Roamer",
     "firepower": 3,
@@ -1748,7 +1748,7 @@
     "id": "TUT005",
     "face": {
       "front": {
-        "name": "Grunt",
+        "name": "Support Grunt",
         "type": "Mercenary",
         "class": "Support",
         "firepower": 2,
@@ -1758,7 +1758,7 @@
         "isHorizontal": false
       }
     },
-    "name": "Grunt",
+    "name": "Support Grunt",
     "type": "Mercenary",
     "class": "Support",
     "firepower": 2,
