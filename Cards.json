@@ -1302,7 +1302,7 @@
     "type": "Wall",
     "set": "WTS",
     "unique": false,
-    "isToken": true
+    "isToken": false
   },
   "WTS045": {
     "id": "WTS045",
@@ -1325,7 +1325,7 @@
     "keywords": [
       "REINFORCED"
     ],
-    "isToken": true
+    "isToken": false
   },
   "WTS046": {
     "id": "WTS046",
@@ -1348,7 +1348,7 @@
     "keywords": [
       "ELECTRONICS"
     ],
-    "isToken": true
+    "isToken": false
   },
   "WTS047": {
     "id": "WTS047",
@@ -1371,14 +1371,14 @@
     "keywords": [
       "ELECTRONICS"
     ],
-    "isToken": true
+    "isToken": false
   },
   "WTS048": {
     "id": "WTS048",
     "face": {
       "front": {
         "name": "Defuse Card",
-        "type": "Defuse_Card",
+        "type": "Defuse Card",
         "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/Objective_Defuse%20Card_Art%20Front.png",
         "isHorizontal": true
       },
@@ -1388,10 +1388,10 @@
         }
     },
     "name": "Defuse Card",
-    "type": "Defuse_Card",
+    "type": "Defuse Card",
     "set": "WTS",
     "unique": false,
-    "isToken": true
+    "isToken": false
   },
   "WTS049": {
     "id": "WTS049",
@@ -1399,7 +1399,7 @@
       "front": {
         "name": "Brutus",
         "type": "Token",
-        "class": "Packhound_Token",
+        "class": "Packhound Token",
         "firepower": 1,
         "armor": 1,
         "speed": 3,
@@ -1413,7 +1413,7 @@
     },
     "name": "Brutus",
     "type": "Token",
-    "class": "Packhound_Token",
+    "class": "Packhound Token",
     "firepower": 1,
     "armor": 1, 
     "speed": 3,
@@ -1433,7 +1433,7 @@
       "front": {
         "name": "Gas Canister",
         "type": "Token",
-        "class": "Smog_Token",
+        "class": "Smog Token",
         "firepower": 0,
         "armor": 1,
         "speed": 0,
@@ -1447,7 +1447,7 @@
     },
     "name": "Gas Canister",
     "type": "Token",
-    "class": "Smog_Token",
+    "class": "Smog Token",
     "firepower": 0,
     "armor": 1, 
     "speed": 0,
@@ -1466,7 +1466,7 @@
     "face": {
       "front": {
         "name": "Game Setup",
-        "type": "Reference_Card",
+        "type": "Reference Card",
         "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/S22__Ref%20Card_Game%20Setup.png",
         "isHorizontal": false
       },
@@ -1476,17 +1476,17 @@
         }
     },
     "name": "Game Setup",
-    "type": "Reference_Card",
+    "type": "Reference Card",
     "set": "WTS",
     "unique": false,
-    "isToken": true
+    "isToken": false
   },
   "REF002": {
     "id": "REF002",
     "face": {
       "front": {
         "name": "Round Structure",
-        "type": "Reference_Card",
+        "type": "Reference Card",
         "class": "Smog Token",
         "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/S22__Ref%20Card_Round%20Structure.png",
         "isHorizontal": false
@@ -1497,17 +1497,17 @@
         }
     },
     "name": "Round Structure",
-    "type": "Reference_Card",
+    "type": "Reference Card",
     "set": "WTS",
     "unique": false,
-    "isToken": true
+    "isToken": false
   },
   "REF003": {
     "id": "REF003",
     "face": {
       "front": {
         "name": "Icons",
-        "type": "Reference_Card",
+        "type": "Reference Card",
         "class": "Smog Token",
         "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/S22__Ref%20Card_Icons.png",
         "isHorizontal": false
@@ -1518,17 +1518,17 @@
         }
     },
     "name": "Icons",
-    "type": "Reference_Card",
+    "type": "Reference Card",
     "set": "WTS",
     "unique": false,
-    "isToken": true
+    "isToken": false
   },
   "REF004": {
     "id": "REF004",
     "face": {
       "front": {
         "name": "Keywords",
-        "type": "Reference_Card",
+        "type": "Reference Card",
         "class": "Smog Token",
         "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/S22__Ref%20Card_Keywords.png",
         "isHorizontal": false
@@ -1539,17 +1539,17 @@
         }
     },
     "name": "Keywords",
-    "type": "Reference_Card",
+    "type": "Reference Card",
     "set": "WTS",
     "unique": false,
-    "isToken": true
+    "isToken": false
   },
   "REF005": {
     "id": "REF005",
     "face": {
       "front": {
         "name": "Basic Actions",
-        "type": "Reference_Card",
+        "type": "Reference Card",
         "class": "Smog Token",
         "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/S22__Ref%20Card_Basic%20Actions.png",
         "isHorizontal": false
@@ -1560,17 +1560,17 @@
         }
     },
     "name": "Basic Actions",
-    "type": "Reference_Card",
+    "type": "Reference Card",
     "set": "WTS",
     "unique": false,
-    "isToken": true
+    "isToken": false
   },
   "REF006": {
     "id": "REF006",
     "face": {
       "front": {
         "name": "Post-Plant",
-        "type": "Reference_Card",
+        "type": "Reference Card",
         "class": "Smog Token",
         "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/S22__Ref%20Card_Post%20Plant.png",
         "isHorizontal": false
@@ -1581,17 +1581,17 @@
         }
     },
     "name": "Post-Plant",
-    "type": "Reference_Card",
+    "type": "Reference Card",
     "set": "WTS",
     "unique": false,
-    "isToken": true
+    "isToken": false
   },
   "REF007": {
     "id": "REF007",
     "face": {
       "front": {
         "name": "Trade Events",
-        "type": "Reference_Card",
+        "type": "Reference Card",
         "class": "Smog Token",
         "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/S22__Ref%20Card_Trade%20Events.png",
         "isHorizontal": false
@@ -1602,17 +1602,17 @@
         }
     },
     "name": "Trade Events",
-    "type": "Reference_Card",
+    "type": "Reference Card",
     "set": "WTS",
     "unique": false,
-    "isToken": true
+    "isToken": false
   },
   "REF008": {
     "id": "REF008",
     "face": {
       "front": {
         "name": "Thank You QR",
-        "type": "Reference_Card",
+        "type": "Reference Card",
         "class": "Smog Token",
         "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/S22__Ref%20Card_Thank%20You%20QR.png",
         "isHorizontal": false
@@ -1623,9 +1623,180 @@
         }
     },
     "name": "Thank You QR",
-    "type": "Reference_Card",
+    "type": "Reference Card",
     "set": "WTS",
     "unique": false,
-    "isToken": true
+    "isToken": false
+  },
+  "TUT001": {
+    "id": "TUT001",
+    "face": {
+      "front": {
+        "name": "Grunt",
+        "type": "Mercenary",
+        "class": "Breacher",
+        "firepower": 1,
+        "armor": 3,
+        "speed": 1,
+        "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/_Tutorial_Merc_Grunt_Breacher.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Grunt",
+    "type": "Mercenary",
+    "class": "Breacher",
+    "firepower": 1,
+    "armor": 3, 
+    "speed": 1,
+    "set": "TUT",
+    "loadoutoption1": "Breaching Charge",
+    "loadoutoption2": "Breaching Charge",
+    "unique": true,
+    "preferred side": [
+      "Attacker"
+    ],
+    "isToken": false
+  },
+  "TUT002": {
+    "id": "TUT002",
+    "face": {
+      "front": {
+        "name": "Grunt",
+        "type": "Mercenary",
+        "class": "Anchor",
+        "firepower": 1,
+        "armor": 3,
+        "speed": 1,
+        "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/_Tutorial_Merc_Grunt_Anchor.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Grunt",
+    "type": "Mercenary",
+    "class": "Anchor",
+    "firepower": 1,
+    "armor": 3, 
+    "speed": 1,
+    "set": "TUT",
+    "loadoutoption1": "Barbed Wire",
+    "loadoutoption2": "Guard Hound",
+    "unique": true,
+    "preferred side": [
+      "Defender"
+    ],
+    "isToken": false
+  },
+    "TUT003": {
+    "id": "TUT003",
+    "face": {
+      "front": {
+        "name": "Grunt",
+        "type": "Mercenary",
+        "class": "Fragger",
+        "firepower": 2,
+        "armor": 2,
+        "speed": 2,
+        "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/_Tutorial_Merc_Grunt_Fragger.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Grunt",
+    "type": "Mercenary",
+    "class": "Fragger",
+    "firepower": 2,
+    "armor": 2, 
+    "speed": 2,
+    "set": "TUT",
+    "loadoutoption1": "Frag Grenade",
+    "loadoutoption2": "Frag Grenade",
+    "unique": true,
+    "preferred side": [
+      "Attacker"
+    ],
+    "isToken": false
+  },
+    "TUT004": {
+    "id": "TUT004",
+    "face": {
+      "front": {
+        "name": "Grunt",
+        "type": "Mercenary",
+        "class": "Roamer",
+        "firepower": 3,
+        "armor": 1,
+        "speed": 3,
+        "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/_Tutorial_Merc_Grunt_Roamer.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Grunt",
+    "type": "Mercenary",
+    "class": "Roamer",
+    "firepower": 3,
+    "armor": 1, 
+    "speed": 3,
+    "set": "TUT",
+    "loadoutoption1": "Sidearm",
+    "loadoutoption2": "Impact Grenade",
+    "unique": true,
+    "preferred side": [
+      "Defender"
+    ],
+    "isToken": false
+  },
+    "TUT005": {
+    "id": "TUT005",
+    "face": {
+      "front": {
+        "name": "Grunt",
+        "type": "Mercenary",
+        "class": "Support",
+        "firepower": 2,
+        "armor": 2,
+        "speed": 2,
+        "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/_Tutorial_Merc_Grunt_Support.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Grunt",
+    "type": "Mercenary",
+    "class": "Support",
+    "firepower": 2,
+    "armor": 2, 
+    "speed": 2,
+    "set": "TUT",
+    "loadoutoption1": "Breaching Charge",
+    "loadoutoption2": "Shrappak",
+    "unique": true,
+    "preferred side": [
+      "Attacker"
+    ],
+    "isToken": false
+  },
+  "TUT006": {
+    "id": "TUT006",
+    "face": {
+      "front": {
+        "name": "Training Grounds",
+        "bombsite": "Killhouse",
+        "type": "Map",
+        "softwalls": 5,
+        "reinforcedwalls": 1,
+        "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/_Tutorial_Map_Training_Grounds.png",
+        "isHorizontal": true
+      },
+      "back": {
+        "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/Objective_Bomb.png",
+        "isHorizontal": true
+        }
+    },
+    "name": "Training Grounds",
+    "bombsite": "Killhouse",
+    "type": "Map",
+    "softwalls": 5,
+    "reinforcedwalls": 1,
+    "set": "TUT",
+    "unique": true,
+    "isToken": false
   }
 }
