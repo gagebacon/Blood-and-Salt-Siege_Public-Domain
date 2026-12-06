@@ -315,31 +315,31 @@
     "id": "WTS011",
     "face": {
       "front": {
-        "name": "Patches",
+        "name": "Bulwark",
         "type": "Mercenary",
         "class": "Defender Support",
-        "firepower": 2,
-        "armor": 2,
-        "speed": 2,
-        "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/S22DSupport_Patches.png",
+        "firepower": 1,
+        "armor": 3,
+        "speed": 1,
+        "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/S22DSupport_Bulwark.png",
         "isHorizontal": false
       }
     },
-    "name": "Patches",
+    "name": "Bulwark",
     "type": "Mercenary",
     "class": "Defender Support",
-    "firepower": 2,
-    "armor": 2, 
-    "speed": 2,
+    "firepower": 1,
+    "armor": 3, 
+    "speed": 1,
     "set": "WTS",
-    "loadoutoption1": "Impact Grenade",
-    "loadoutoption2": "Barbed Wire",
+    "loadoutoption1": "Barbed Wire",
+    "loadoutoption2": "Guard Hound",
     "unique": true,
     "preferred side": [
       "Defender"
     ],
     "keywords": [
-      "ELECTRONICS"
+      "PROTECTOR"
     ],
     "isToken": false
   },
