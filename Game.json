@@ -1,6 +1,5 @@
 {
     "name": "Blood and Salt: Siege",
-    "menuBackgroundImage": "https://raw.githubusercontent.com/gagebacon/Blood-and-Salt-Siege_Public-Domain/82aed62ce97ce8b0a1585724b18be1425f719edb/Card%20Gallery/__Card%20Back_Mercenaries.png",
     "deckBuilding": {
         "mainFilters": [
             "class",
@@ -13,46 +12,70 @@
             {
                 "title": "Constructed",
                 "gameplay": "SearchandDestroy",
-                "deckRuleset": "ConstructedRules"
+                "deckRuleset": "ConstructedRules",
+                "gameModes": [
+                    {
+                        "players": 2,
+                        "title": "Constructed"
+                    }
+                ]
             },
             {
                 "title": "Pick-and-ban",
-                "gameplay": "SearchandDestroy",
-                "deckRuleset": "PickandBanRules"
+                "gameplay": "Pick-and-ban",
+                "deckRuleset": "PickandBanRules",
+                "gameModes": [
+                    {
+                        "title": "Pick-and-ban",
+                        "players": 2
+                    }
+                ]
             }
         ],
         "deckRulesets": {
             "ConstructedRules": {
-                "general": { 
-                    "min": 15, 
-                    "max": 18, 
-                    "maxPerCard": 8 
+                "general": {
+                    "min": 15,
+                    "max": 18,
+                    "maxPerCard": 8
                 },
                 "categories": [
-                {
-                    "category": "Mercenary", "min": 5, "max": 5 
-                },
-                { 
-                    "category": "Asset", "min": 8, "max": 8 
-                },
-                { 
-                    "category": "Map", "min": 2, "max": 2 
-                },
-                { 
-                    "category": "Sideboard", "min": 11, "max": 11 
-                }
+                    {
+                        "category": "Mercenary",
+                        "min": 5,
+                        "max": 5
+                    },
+                    {
+                        "category": "Asset",
+                        "min": 8,
+                        "max": 8
+                    },
+                    {
+                        "category": "Map",
+                        "min": 2,
+                        "max": 2
+                    },
+                    {
+                        "category": "Sideboard",
+                        "min": 11,
+                        "max": 11
+                    }
                 ]
             },
             "PickandBanRules": {
-                "general": { 
-                    "min": 24, 
-                    "max": 24, 
-                    "maxPerCard": 1
+                "general": {
+                    "maxPerCard": 1,
+                    "min": 0,
+                    "max": 24
                 },
                 "categories": [
-                { 
-                    "category": "Mercenary", "min": 24, "max": 24 
-                }
+                    {
+                        "category": "Mercenary",
+                        "max": 24,
+                        "min": 24,
+                        "ignoreTotalCount": true,
+                        "maxPerCard": 1
+                    }
                 ]
             }
         }
@@ -62,65 +85,67 @@
             "mulligan": {
                 "triggeredByButton": true,
                 "info": "Choose your loadout options.",
-                "startingHandSize": 24,
-                "mulliganCount": {
-                    "max": 1
-                },
                 "mulliganCycle": {
                     "selectionRange": {
                         "min": 8
-                    }
-                }
+                    },
+                    "keepCardsOrder": true
+                },
+                "mulliganCount": {
+                    "max": 0
+                },
+                "startingHandSize": 24
             },
             "newTurn": {
                 "drawOnStart": false,
                 "sharedTurn": true,
-                "drawPerTurn": 0
+                "drawPerTurn": 0,
+                "firstPlayerTokenName": "Initiative"
             },
             "draggableTokens": [
                 {
-                  "id": "ArmorDmgCounter",
-                  "name": "Armor Damage Counter",
-                  "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/Armor%20Dmg%20Token.png"
+                    "id": "ArmorDmgCounter",
+                    "name": "Armor Damage Counter",
+                    "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/Armor%20Dmg%20Token.png"
                 },
                 {
-                  "id": "AbilityUseCounter",
-                  "name": "Ability Use Counter",
-                  "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/Ability%20Counter%20Token.png"
+                    "id": "AbilityUseCounter",
+                    "name": "Ability Use Counter",
+                    "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/Ability%20Counter%20Token.png"
                 },
                 {
-                  "id": "TargetingCounterRed",
-                  "name": "Targeting Counter (Red)",
-                  "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/Targeting%20Tokens_1Red.png"
+                    "id": "TargetingCounterRed",
+                    "name": "Targeting Counter (Red)",
+                    "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/Targeting%20Tokens_1Red.png"
                 },
                 {
-                  "id": "TargetingCounterBlue",
-                  "name": "Targeting Counter (Blue)",
-                  "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/Targeting%20Tokens_2Blue.png"
+                    "id": "TargetingCounterBlue",
+                    "name": "Targeting Counter (Blue)",
+                    "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/Targeting%20Tokens_2Blue.png"
                 },
                 {
-                  "id": "TargetingCounterGreen",
-                  "name": "Targeting Counter (Green)",
-                  "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/Targeting%20Tokens_3Green.png"
+                    "id": "TargetingCounterGreen",
+                    "name": "Targeting Counter (Green)",
+                    "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/Targeting%20Tokens_3Green.png"
                 },
                 {
-                  "id": "TargetingCounterYellow",
-                  "name": "Targeting Counter (Yellow)",
-                  "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/Targeting%20Tokens_4Yellow.png"
+                    "id": "TargetingCounterYellow",
+                    "name": "Targeting Counter (Yellow)",
+                    "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/Targeting%20Tokens_4Yellow.png"
                 },
                 {
-                  "id": "TargetingCounterPurple",
-                  "name": "Targeting Counter (Purple)",
-                  "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/Targeting%20Tokens_5Purple.png"
+                    "id": "TargetingCounterPurple",
+                    "name": "Targeting Counter (Purple)",
+                    "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/Targeting%20Tokens_5Purple.png"
                 },
                 {
-                  "id": "TargetingCounterOrange",
-                  "name": "Targeting Counter (Orange)",
-                  "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/Targeting%20Tokens_6Orange.png"
+                    "id": "TargetingCounterOrange",
+                    "name": "Targeting Counter (Orange)",
+                    "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/Targeting%20Tokens_6Orange.png"
                 }
-              ],
-             "countersStartingValues": [
-                0
+            ],
+            "countersStartingValues": [
+                60
             ],
             "tokens": [
                 {
@@ -180,42 +205,42 @@
             ],
             "sections": {
                 "sharedZone": {
-                "height": 11,
-                "layout": {
-                "direction": "row",
-                "content": [
-                    { 
-                    "section": "Map",
-                    "style": {
-                    "width": "1vh"
+                    "height": 14,
+                    "layout": {
+                        "direction": "row",
+                        "content": [
+                            {
+                                "section": "Map",
+                                "style": {
+                                    "width": "1vh"
+                                }
+                            },
+                            {
+                                "section": "Lane_1_Walls",
+                                "style": {
+                                    "width": "33vh",
+                                    "marginLeft": "auto"
+                                }
+                            },
+                            {
+                                "section": "Lane_2_Walls",
+                                "style": {
+                                    "width": "33vh",
+                                    "alignment": "CENTER"
+                                }
+                            },
+                            {
+                                "section": "Lane_3_Walls",
+                                "style": {
+                                    "width": "33vh",
+                                    "alignment": "END",
+                                    "marginRight": "auto"
+                                }
+                            }
+                        ]
                     }
-                    },
-                    { 
-                    "section": "Lane_1_Walls",
-                    "style": {
-                    "width": "33vh",
-                    "marginLeft": "auto"
-                    }
-                    },
-                    { 
-                    "section": "Lane_2_Walls",
-                    "style": {
-                    "width": "33vh",
-                    "alignment": "CENTER"
-                    }
-                    }, 
-                    { 
-                    "section": "Lane_3_Walls",
-                    "style": {
-                    "width": "33vh",
-                    "alignment": "END",
-                    "marginRight": "auto"
-                    }
-                    }
-                ]
-            }
-        },
-            "customSections": [
+                },
+                "customSections": [
                     "Stack",
                     "Map",
                     "Lane_1_Walls",
@@ -231,7 +256,7 @@
                     "Reaction_Slot_2",
                     "Casualty_Pile"
                 ],
-                "layout": {  
+                "layout": {
                     "direction": "row",
                     "isSymetricalForOpponents": true,
                     "content": [
@@ -253,9 +278,9 @@
                                     "section": "Initiative_Slot",
                                     "alignment": "CENTER",
                                     "style": {
-                                    "width": "22vh",
-                                    "marginLeft": "auto",
-                                    "marginRight": "auto"
+                                        "width": "22vh",
+                                        "marginLeft": "auto",
+                                        "marginRight": "auto"
                                     }
                                 }
                             ]
@@ -270,9 +295,9 @@
                                     "section": "Reaction_Slot_1",
                                     "alignment": "CENTER",
                                     "style": {
-                                    "width": "22vh",
-                                    "marginLeft": "auto",
-                                    "marginRight": "auto"
+                                        "width": "22vh",
+                                        "marginLeft": "auto",
+                                        "marginRight": "auto"
                                     }
                                 }
                             ]
@@ -287,9 +312,9 @@
                                     "section": "Reaction_Slot_2",
                                     "alignment": "CENTER",
                                     "style": {
-                                    "width": "22vh",
-                                    "marginLeft": "auto",
-                                    "marginRight": "auto"
+                                        "width": "22vh",
+                                        "marginLeft": "auto",
+                                        "marginRight": "auto"
                                     }
                                 }
                             ]
@@ -303,7 +328,7 @@
                                 {
                                     "section": "Casualty_Zone",
                                     "isSymetricalForOpponents": true,
-                                     "style": {
+                                    "style": {
                                         "marginLeft": "auto",
                                         "width": "80%"
                                     }
@@ -312,7 +337,7 @@
                         }
                     ]
                 },
-                 "autoPlayFromHand": {
+                "autoPlayFromHand": {
                     "Mercenary": "Stack",
                     "Asset": "Stack",
                     "Map": "Stack",
@@ -332,7 +357,7 @@
                         "isDefaultSection": true,
                         "title": "Stack",
                         "isHidden": "no",
-                        "height": "HUGE",
+                        "height": 40,
                         "alignment": "NONE",
                         "isHorizontalAllowed": true,
                         "isGroupForbidden": true,
@@ -342,7 +367,7 @@
                         "isDefaultSection": true,
                         "title": "Intel_Zone",
                         "isHidden": "no",
-                        "height": "SMALL",
+                        "height": 13,
                         "alignment": "START",
                         "isHorizontalAllowed": true,
                         "isGroupForbidden": true,
@@ -352,7 +377,7 @@
                         "isDefaultSection": true,
                         "title": "Map",
                         "isHidden": "no",
-                        "height": "SMALL",
+                        "height": 13,
                         "alignment": "CENTER",
                         "isHorizontalAllowed": true,
                         "isHorizontal": true,
@@ -363,7 +388,7 @@
                         "title": "Lane_1_Walls",
                         "isShared": true,
                         "isHidden": "no",
-                        "height": "SMALL",
+                        "height": 13,
                         "alignment": "CENTER",
                         "isHorizontalAllowed": true,
                         "enterTapped": false,
@@ -373,7 +398,7 @@
                         "title": "Lane_2_Walls",
                         "isShared": true,
                         "isHidden": "no",
-                        "height": "SMALL",
+                        "height": 13,
                         "alignment": "CENTER",
                         "isHorizontalAllowed": true,
                         "enterTapped": false,
@@ -383,7 +408,7 @@
                         "title": "Lane_3_Walls",
                         "isShared": true,
                         "isHidden": "no",
-                        "height": "SMALL",
+                        "height": 13,
                         "alignment": "CENTER",
                         "isHorizontalAllowed": true,
                         "enterTapped": false,
@@ -392,7 +417,7 @@
                     "Lane_1": {
                         "title": "Lane_1",
                         "isHidden": "no",
-                        "height": "MEDIUM",
+                        "height": 17,
                         "alignment": "CENTER",
                         "isHorizontalAllowed": true,
                         "enterTapped": false,
@@ -401,7 +426,7 @@
                     "Lane_2": {
                         "title": "Lane_2",
                         "isHidden": "no",
-                        "height": "MEDIUM",
+                        "height": 17,
                         "alignment": "CENTER",
                         "isHorizontalAllowed": true,
                         "enterTapped": false,
@@ -410,7 +435,7 @@
                     "Lane_3": {
                         "title": "Lane_3",
                         "isHidden": "no",
-                        "height": "MEDIUM",
+                        "height": 17,
                         "alignment": "CENTER",
                         "isHorizontalAllowed": true,
                         "enterTapped": false,
@@ -420,7 +445,7 @@
                         "isDefaultSection": true,
                         "title": "Defuses_Zone",
                         "isHidden": "no",
-                        "height": "SMALL",
+                        "height": 13,
                         "alignment": "START",
                         "isHorizontalAllowed": true,
                         "isGroupForbidden": true,
@@ -429,7 +454,7 @@
                     "Casualty_Zone": {
                         "title": "Casualty_Zone",
                         "isHidden": "no",
-                        "height": "SMALL",
+                        "height": 13,
                         "alignment": "START",
                         "opponentAlignment": "START",
                         "displayedTitle": "Casualty Zone",
@@ -440,7 +465,7 @@
                     "Initiative_Slot": {
                         "title": "Initiative_Slot",
                         "isHidden": "no",
-                        "height": "SMALL",
+                        "height": 13,
                         "alignment": "CENTER",
                         "isHorizontalAllowed": true,
                         "enterTapped": false,
@@ -449,7 +474,7 @@
                     "Reaction_Slot_1": {
                         "title": "Reaction_Slot_1",
                         "isHidden": "no",
-                        "height": "SMALL",
+                        "height": 13,
                         "alignment": "CENTER",
                         "isHorizontalAllowed": true,
                         "enterTapped": false,
@@ -458,14 +483,496 @@
                     "Reaction_Slot_2": {
                         "title": "Reaction_Slot_2",
                         "isHidden": "no",
-                        "height": "SMALL",
+                        "height": 13,
                         "alignment": "CENTER",
                         "isHorizontalAllowed": true,
                         "enterTapped": false,
                         "displayedTitle": "Reaction Slot"
                     }
                 }
-            }
+            },
+            "beforeGameStart": {
+                "boardCardSelection": [
+                    {
+                        "category": "Mercenaries",
+                        "min": 5,
+                        "max": 5,
+                        "unselectedDestination": "Sideboard"
+                    },
+                    {
+                        "category": "Assets",
+                        "min": 8,
+                        "max": 8,
+                        "unselectedDestination": "Sideboard"
+                    }
+                ],
+                "initialBoardSetup": []
+            },
+            "defaultNotes": "You share 60 ticks for the round with your opponent. Actions at their resolution remove ticks from this pool. "
+        },
+        "Pick-and-ban": {
+            "mulligan": {
+                "info": "Choose your loadout options.",
+                "startingHandSize": 0
+            },
+            "newTurn": {
+                "drawOnStart": false,
+                "sharedTurn": true,
+                "drawPerTurn": 0,
+                "firstPlayerTokenName": "Initiative"
+            },
+            "draggableTokens": [
+                {
+                    "id": "ArmorDmgCounter",
+                    "name": "Armor Damage Counter",
+                    "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/Armor%20Dmg%20Token.png"
+                },
+                {
+                    "id": "AbilityUseCounter",
+                    "name": "Ability Use Counter",
+                    "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/Ability%20Counter%20Token.png"
+                },
+                {
+                    "id": "TargetingCounterRed",
+                    "name": "Targeting Counter (Red)",
+                    "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/Targeting%20Tokens_1Red.png"
+                },
+                {
+                    "id": "TargetingCounterBlue",
+                    "name": "Targeting Counter (Blue)",
+                    "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/Targeting%20Tokens_2Blue.png"
+                },
+                {
+                    "id": "TargetingCounterGreen",
+                    "name": "Targeting Counter (Green)",
+                    "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/Targeting%20Tokens_3Green.png"
+                },
+                {
+                    "id": "TargetingCounterYellow",
+                    "name": "Targeting Counter (Yellow)",
+                    "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/Targeting%20Tokens_4Yellow.png"
+                },
+                {
+                    "id": "TargetingCounterPurple",
+                    "name": "Targeting Counter (Purple)",
+                    "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/Targeting%20Tokens_5Purple.png"
+                },
+                {
+                    "id": "TargetingCounterOrange",
+                    "name": "Targeting Counter (Orange)",
+                    "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/Targeting%20Tokens_6Orange.png"
+                }
+            ],
+            "countersStartingValues": [
+                60
+            ],
+            "tokens": [
+                {
+                    "name": "Initiative",
+                    "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/Initiative%20Token.png",
+                    "isUnique": true,
+                    "leavesAtEndOfTurn": false
+                },
+                {
+                    "name": "Gas Canister",
+                    "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/S22DToken_Gas%20Canister.png",
+                    "isUnique": false,
+                    "leavesAtEndOfTurn": false
+                },
+                {
+                    "name": "Brutus",
+                    "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/S22DToken_Brutus.png",
+                    "isUnique": true,
+                    "leavesAtEndOfTurn": false
+                },
+                {
+                    "name": "Defuse Card",
+                    "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/Objective_Defuse%20Card_Art%20Back.png",
+                    "isUnique": false,
+                    "leavesAtEndOfTurn": false
+                },
+                {
+                    "name": "Default Drone",
+                    "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/S22Intel_Drone_Back.png",
+                    "isUnique": false,
+                    "leavesAtEndOfTurn": false
+                },
+                {
+                    "name": "Default Camera",
+                    "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/S22Intel_Camera_Back.png",
+                    "isUnique": false,
+                    "leavesAtEndOfTurn": false
+                },
+                {
+                    "name": "Reinforced Wall",
+                    "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/S22Wall_Reinforced%20Wall_Front.png",
+                    "isUnique": false,
+                    "leavesAtEndOfTurn": false
+                },
+                {
+                    "name": "Soft Wall",
+                    "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/S22Wall_Soft%20Wall_Front.png",
+                    "isUnique": false,
+                    "leavesAtEndOfTurn": false
+                },
+                {
+                    "name": "Destroyed Wall",
+                    "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/S22Wall_Destroyed%20Wall_Back.png",
+                    "isUnique": false,
+                    "leavesAtEndOfTurn": false
+                }
+            ],
+            "sections": {
+                "sharedZone": {
+                    "height": 14,
+                    "layout": {
+                        "direction": "row",
+                        "content": [
+                            {
+                                "section": "Map",
+                                "style": {
+                                    "width": "1vh"
+                                }
+                            },
+                            {
+                                "section": "Lane_1_Walls",
+                                "style": {
+                                    "width": "33vh",
+                                    "marginLeft": "auto"
+                                }
+                            },
+                            {
+                                "section": "Lane_2_Walls",
+                                "style": {
+                                    "width": "33vh",
+                                    "alignment": "CENTER"
+                                }
+                            },
+                            {
+                                "section": "Lane_3_Walls",
+                                "style": {
+                                    "width": "33vh",
+                                    "alignment": "END",
+                                    "marginRight": "auto"
+                                }
+                            }
+                        ]
+                    }
+                },
+                "customSections": [
+                    "Stack",
+                    "Map",
+                    "Lane_1_Walls",
+                    "Lane_2_Walls",
+                    "Lane_3_Walls",
+                    "Intel_Zone",
+                    "Lane_1",
+                    "Lane_2",
+                    "Lane_3",
+                    "Defuses_Zone",
+                    "Initiative Slot",
+                    "Reaction_Slot_1",
+                    "Reaction_Slot_2",
+                    "Casualty_Pile"
+                ],
+                "layout": {
+                    "direction": "row",
+                    "isSymetricalForOpponents": true,
+                    "content": [
+                        {
+                            "direction": "column",
+                            "content": [
+                                {
+                                    "section": "Intel_Zone"
+                                }
+                            ]
+                        },
+                        {
+                            "direction": "column",
+                            "content": [
+                                {
+                                    "section": "Lane_1"
+                                },
+                                {
+                                    "section": "Initiative_Slot",
+                                    "alignment": "CENTER",
+                                    "style": {
+                                        "width": "22vh",
+                                        "marginLeft": "auto",
+                                        "marginRight": "auto"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "direction": "column",
+                            "content": [
+                                {
+                                    "section": "Lane_2"
+                                },
+                                {
+                                    "section": "Reaction_Slot_1",
+                                    "alignment": "CENTER",
+                                    "style": {
+                                        "width": "22vh",
+                                        "marginLeft": "auto",
+                                        "marginRight": "auto"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "direction": "column",
+                            "content": [
+                                {
+                                    "section": "Lane_3"
+                                },
+                                {
+                                    "section": "Reaction_Slot_2",
+                                    "alignment": "CENTER",
+                                    "style": {
+                                        "width": "22vh",
+                                        "marginLeft": "auto",
+                                        "marginRight": "auto"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "direction": "column",
+                            "content": [
+                                {
+                                    "section": "Defuses_Zone"
+                                },
+                                {
+                                    "section": "Casualty_Zone",
+                                    "isSymetricalForOpponents": true,
+                                    "style": {
+                                        "marginLeft": "auto",
+                                        "width": "80%"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "autoPlayFromHand": {
+                    "Mercenary": "Stack",
+                    "Asset": "Stack",
+                    "Map": "Stack",
+                    "Token": "Stack",
+                    "Wall": "Stack",
+                    "Reference_Card": "Stack",
+                    "Intel": "Intel_Zone",
+                    "Defuse_Card": "Defuses_Zone"
+                },
+                "autoPlayFromStack": {
+                    "Map": "Map",
+                    "Intel": "Intel_Zone",
+                    "Defuse_Card": "Defuses_Zone"
+                },
+                "sectionsDict": {
+                    "Stack": {
+                        "isDefaultSection": true,
+                        "title": "Stack",
+                        "isHidden": "no",
+                        "height": 40,
+                        "alignment": "NONE",
+                        "isHorizontalAllowed": true,
+                        "isGroupForbidden": true,
+                        "displayedTitle": "Stack"
+                    },
+                    "Intel_Zone": {
+                        "isDefaultSection": true,
+                        "title": "Intel_Zone",
+                        "isHidden": "no",
+                        "height": 13,
+                        "alignment": "START",
+                        "isHorizontalAllowed": true,
+                        "isGroupForbidden": true,
+                        "displayedTitle": "Intel Zone"
+                    },
+                    "Map": {
+                        "isDefaultSection": true,
+                        "title": "Map",
+                        "isHidden": "no",
+                        "height": 13,
+                        "alignment": "CENTER",
+                        "isHorizontalAllowed": true,
+                        "isHorizontal": true,
+                        "isGroupForbidden": true,
+                        "displayedTitle": "Map"
+                    },
+                    "Lane_1_Walls": {
+                        "title": "Lane_1_Walls",
+                        "isShared": true,
+                        "isHidden": "no",
+                        "height": 13,
+                        "alignment": "CENTER",
+                        "isHorizontalAllowed": true,
+                        "enterTapped": false,
+                        "displayedTitle": "Walls"
+                    },
+                    "Lane_2_Walls": {
+                        "title": "Lane_2_Walls",
+                        "isShared": true,
+                        "isHidden": "no",
+                        "height": 13,
+                        "alignment": "CENTER",
+                        "isHorizontalAllowed": true,
+                        "enterTapped": false,
+                        "displayedTitle": "Walls"
+                    },
+                    "Lane_3_Walls": {
+                        "title": "Lane_3_Walls",
+                        "isShared": true,
+                        "isHidden": "no",
+                        "height": 13,
+                        "alignment": "CENTER",
+                        "isHorizontalAllowed": true,
+                        "enterTapped": false,
+                        "displayedTitle": "Walls"
+                    },
+                    "Lane_1": {
+                        "title": "Lane_1",
+                        "isHidden": "no",
+                        "height": 17,
+                        "alignment": "CENTER",
+                        "isHorizontalAllowed": true,
+                        "enterTapped": false,
+                        "displayedTitle": "Lane 1"
+                    },
+                    "Lane_2": {
+                        "title": "Lane_2",
+                        "isHidden": "no",
+                        "height": 17,
+                        "alignment": "CENTER",
+                        "isHorizontalAllowed": true,
+                        "enterTapped": false,
+                        "displayedTitle": "Lane 2"
+                    },
+                    "Lane_3": {
+                        "title": "Lane_3",
+                        "isHidden": "no",
+                        "height": 17,
+                        "alignment": "CENTER",
+                        "isHorizontalAllowed": true,
+                        "enterTapped": false,
+                        "displayedTitle": "Lane 3"
+                    },
+                    "Defuses_Zone": {
+                        "isDefaultSection": true,
+                        "title": "Defuses_Zone",
+                        "isHidden": "no",
+                        "height": 13,
+                        "alignment": "START",
+                        "isHorizontalAllowed": true,
+                        "isGroupForbidden": true,
+                        "displayedTitle": "Defuses"
+                    },
+                    "Casualty_Zone": {
+                        "title": "Casualty_Zone",
+                        "isHidden": "no",
+                        "height": 13,
+                        "alignment": "START",
+                        "opponentAlignment": "START",
+                        "displayedTitle": "Casualty Zone",
+                        "noQuickActions": true,
+                        "keepTappedNewTurn": true,
+                        "enterTapped": true
+                    },
+                    "Initiative_Slot": {
+                        "title": "Initiative_Slot",
+                        "isHidden": "no",
+                        "height": 13,
+                        "alignment": "CENTER",
+                        "isHorizontalAllowed": true,
+                        "enterTapped": false,
+                        "displayedTitle": "Initiative Slot"
+                    },
+                    "Reaction_Slot_1": {
+                        "title": "Reaction_Slot_1",
+                        "isHidden": "no",
+                        "height": 13,
+                        "alignment": "CENTER",
+                        "isHorizontalAllowed": true,
+                        "enterTapped": false,
+                        "displayedTitle": "Reaction Slot"
+                    },
+                    "Reaction_Slot_2": {
+                        "title": "Reaction_Slot_2",
+                        "isHidden": "no",
+                        "height": 13,
+                        "alignment": "CENTER",
+                        "isHorizontalAllowed": true,
+                        "enterTapped": false,
+                        "displayedTitle": "Reaction Slot"
+                    },
+                    "Ticks": {
+                        "isHidden": "no",
+                        "height": 15,
+                        "alignment": "START"
+                    }
+                }
+            },
+            "beforeGameStart": {
+                "boardCardSelection": [],
+                "initialBoardSetup": {
+                    "0": [
+                        {
+                            "count": 1,
+                            "destination": "Lane_1_Walls",
+                            "createCardId": "WTS001, WTS002, WTS003, WTS004",
+                            "overrideState": {
+                                "isHidden": "no"
+                            }
+                        },
+                        {
+                            "count": 1,
+                            "destination": "Lane_2_Walls",
+                            "createCardId": "WTS005, WTS006, WTS007, WTS008",
+                            "overrideState": {
+                                "isHidden": "no"
+                            }
+                        },
+                        {
+                            "count": 1,
+                            "destination": "Lane_3_Walls",
+                            "createCardId": "WTS009, WTS010, WTS011, WTS012",
+                            "overrideState": {
+                                "isHidden": "no"
+                            }
+                        }
+                    ],
+                    "1": [
+                        {
+                            "count": 1,
+                            "destination": "Lane_1_Walls",
+                            "createCardId": "WTS021, WTS022, WTS023, WTS024",
+                            "overrideState": {
+                                "isHidden": "no"
+                            }
+                        },
+                        {
+                            "count": 1,
+                            "destination": "Lane_2_Walls",
+                            "createCardId": "WTS017, WTS018, WTS019, WTS020",
+                            "overrideState": {
+                                "isHidden": "no"
+                            }
+                        },
+                        {
+                            "count": 1,
+                            "destination": "Lane_3_Walls",
+                            "createCardId": "WTS0013, WTS014, WTS015, WTS016",
+                            "overrideState": {
+                                "isHidden": "no"
+                            }
+                        }
+                    ]
+                }
+            },
+            "defaultNotes": "You share 60 ticks for the round with your opponent. Actions at their resolution remove ticks from this pool. "
         }
     },
     "defaultResources": {
@@ -473,6 +980,14 @@
     },
     "cards": {
         "dataUrl": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Cards.json",
-        "cardBack": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/__Card%20Back_Mercenaries.png"
+        "cardBack": "https://raw.githubusercontent.com/gagebacon/Blood-and-Salt-Siege_Public-Domain/286ad5252489569cd5664e82f8cd3089a11aa29c/Card%20Gallery/___Card%20Back_%20Standard.png",
+        "extraCardBacks": {
+            "Assets": "https://raw.githubusercontent.com/gagebacon/Blood-and-Salt-Siege_Public-Domain/286ad5252489569cd5664e82f8cd3089a11aa29c/Card%20Gallery/___Card%20Back_%20Standard.png",
+            "Mercenaries": "https://raw.githubusercontent.com/gagebacon/Blood-and-Salt-Siege_Public-Domain/286ad5252489569cd5664e82f8cd3089a11aa29c/Card%20Gallery/__Card%20Back_Mercenaries.png"
         }
+    },
+    "menuBackgroundImage": "https://raw.githubusercontent.com/gagebacon/Blood-and-Salt-Siege_Public-Domain/286ad5252489569cd5664e82f8cd3089a11aa29c/Card%20Gallery/Operation%20Iron%20Bayou.png",
+    "defaultRessources": {
+        "decksUrl": "https://raw.githubusercontent.com/gagebacon/Blood-and-Salt-Siege_Public-Domain/refs/heads/main/Decks.json"
+    }
 }
