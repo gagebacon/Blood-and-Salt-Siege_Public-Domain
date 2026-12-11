@@ -83,7 +83,6 @@
     "gameplay": {
         "SearchandDestroy": {
             "mulligan": {
-                "triggeredByButton": true,
                 "info": "Choose your loadout options.",
                 "mulliganCycle": {
                     "selectionRange": {
@@ -91,16 +90,18 @@
                     },
                     "keepCardsOrder": true
                 },
-                "mulliganCount": {
-                    "max": 0
-                },
-                "startingHandSize": 24
+                "triggeredByButton": true,
+                "startingHandSize": 8,
+                "postMulligan": {
+                    "keepCardsOrder": true
+                }
             },
             "newTurn": {
                 "drawOnStart": false,
                 "sharedTurn": true,
                 "drawPerTurn": 0,
-                "firstPlayerTokenName": "Initiative"
+                "firstPlayerTokenName": "Initiative",
+                "turnOrder": "teamsSimultaneous"
             },
             "draggableTokens": [
                 {
@@ -513,13 +514,14 @@
         "Pick-and-ban": {
             "mulligan": {
                 "info": "Choose your loadout options.",
-                "startingHandSize": 0
+                "startingHandSize": 8
             },
             "newTurn": {
                 "drawOnStart": false,
                 "sharedTurn": true,
                 "drawPerTurn": 0,
-                "firstPlayerTokenName": "Initiative"
+                "firstPlayerTokenName": "Initiative",
+                "turnOrder": "teamsSimultaneous"
             },
             "draggableTokens": [
                 {
@@ -999,8 +1001,8 @@
             "Mercenaries": "https://raw.githubusercontent.com/gagebacon/Blood-and-Salt-Siege_Public-Domain/286ad5252489569cd5664e82f8cd3089a11aa29c/Card%20Gallery/__Card%20Back_Mercenaries.png"
         }
     },
-    "menuBackgroundImage": "https://raw.githubusercontent.com/gagebacon/Blood-and-Salt-Siege_Public-Domain/286ad5252489569cd5664e82f8cd3089a11aa29c/Card%20Gallery/Operation%20Iron%20Bayou.png",
     "defaultRessources": {
         "decksUrl": "https://raw.githubusercontent.com/gagebacon/Blood-and-Salt-Siege_Public-Domain/refs/heads/main/Decks.json"
-    }
+    },
+    "menuBackgroundImage": "https://raw.githubusercontent.com/gagebacon/Blood-and-Salt-Siege_Public-Domain/286ad5252489569cd5664e82f8cd3089a11aa29c/Card%20Gallery/Operation%20Iron%20Bayou.png"
 }
