@@ -916,7 +916,14 @@
                 }
             },
             "beforeGameStart": {
-                "boardCardSelection": [],
+                "boardCardSelection": [
+                    {
+                        "category": "Mercenaries",
+                        "min": 5,
+                        "max": 5,
+                        "unselectedDestination": "ExileHidden"
+                    }
+                ],
                 "initialBoardSetup": {
                     "0": [
                         {
@@ -925,7 +932,8 @@
                             "createCardId": "WTS001, WTS002, WTS003, WTS004",
                             "overrideState": {
                                 "isHidden": "no"
-                            }
+                            },
+                            "waitForPlayerTurn": true
                         },
                         {
                             "count": 1,
@@ -933,7 +941,8 @@
                             "createCardId": "WTS005, WTS006, WTS007, WTS008",
                             "overrideState": {
                                 "isHidden": "no"
-                            }
+                            },
+                            "waitForPlayerTurn": true
                         },
                         {
                             "count": 1,
@@ -941,7 +950,8 @@
                             "createCardId": "WTS009, WTS010, WTS011, WTS012",
                             "overrideState": {
                                 "isHidden": "no"
-                            }
+                            },
+                            "waitForPlayerTurn": true
                         }
                     ],
                     "1": [
@@ -951,7 +961,8 @@
                             "createCardId": "WTS021, WTS022, WTS023, WTS024",
                             "overrideState": {
                                 "isHidden": "no"
-                            }
+                            },
+                            "waitForPlayerTurn": true
                         },
                         {
                             "count": 1,
@@ -959,15 +970,17 @@
                             "createCardId": "WTS017, WTS018, WTS019, WTS020",
                             "overrideState": {
                                 "isHidden": "no"
-                            }
+                            },
+                            "waitForPlayerTurn": true
                         },
                         {
                             "count": 1,
                             "destination": "Lane_3_Walls",
-                            "createCardId": "WTS0013, WTS014, WTS015, WTS016",
+                            "createCardId": "WTS013, WTS014, WTS015, WTS016",
                             "overrideState": {
                                 "isHidden": "no"
-                            }
+                            },
+                            "waitForPlayerTurn": true
                         }
                     ]
                 }
