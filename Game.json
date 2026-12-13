@@ -931,58 +931,220 @@
                         {
                             "count": 1,
                             "destination": "Lane_1_Walls",
-                            "createCardId": "WTS001, WTS002, WTS003, WTS004",
+                            "createCardId": "WTS001",
                             "overrideState": {
                                 "isHidden": "no"
                             },
-                            "waitForPlayerTurn": true
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 1,
+                            "destination": "Lane_1_Walls",
+                            "createCardId": "WTS002",
+                            "overrideState": {
+                                "isHidden": "no"
+                            },
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 1,
+                            "destination": "Lane_1_Walls",
+                            "createCardId": "WTS003",
+                            "overrideState": {
+                                "isHidden": "no"
+                            },
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 1,
+                            "destination": "Lane_1_Walls",
+                            "createCardId": "WTS004",
+                            "overrideState": {
+                                "isHidden": "no"
+                            },
+                            "waitForPlayerTurn": false
                         },
                         {
                             "count": 1,
                             "destination": "Lane_2_Walls",
-                            "createCardId": "WTS005, WTS006, WTS007, WTS008",
+                            "createCardId": "WTS005",
                             "overrideState": {
                                 "isHidden": "no"
                             },
-                            "waitForPlayerTurn": true
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 1,
+                            "destination": "Lane_2_Walls",
+                            "createCardId": "WTS006",
+                            "overrideState": {
+                                "isHidden": "no"
+                            },
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 1,
+                            "destination": "Lane_2_Walls",
+                            "createCardId": "WTS007",
+                            "overrideState": {
+                                "isHidden": "no"
+                            },
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 1,
+                            "destination": "Lane_2_Walls",
+                            "createCardId": "WTS008",
+                            "overrideState": {
+                                "isHidden": "no"
+                            },
+                            "waitForPlayerTurn": false
                         },
                         {
                             "count": 1,
                             "destination": "Lane_3_Walls",
-                            "createCardId": "WTS009, WTS010, WTS011, WTS012",
+                            "createCardId": "WTS009",
                             "overrideState": {
                                 "isHidden": "no"
                             },
-                            "waitForPlayerTurn": true
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 1,
+                            "destination": "Lane_3_Walls",
+                            "createCardId": "WTS010",
+                            "overrideState": {
+                                "isHidden": "no"
+                            },
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 1,
+                            "destination": "Lane_3_Walls",
+                            "createCardId": "WTS011",
+                            "overrideState": {
+                                "isHidden": "no"
+                            },
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 1,
+                            "destination": "Lane_3_Walls",
+                            "createCardId": "WTS012",
+                            "overrideState": {
+                                "isHidden": "no"
+                            },
+                            "waitForPlayerTurn": false
                         }
                     ],
                     "1": [
                         {
                             "count": 1,
                             "destination": "Lane_1_Walls",
-                            "createCardId": "WTS021, WTS022, WTS023, WTS024",
+                            "createCardId": "WTS024",
                             "overrideState": {
                                 "isHidden": "no"
                             },
-                            "waitForPlayerTurn": true
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 1,
+                            "destination": "Lane_1_Walls",
+                            "createCardId": "WTS023",
+                            "overrideState": {
+                                "isHidden": "no"
+                            },
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 1,
+                            "destination": "Lane_1_Walls",
+                            "createCardId": "WTS022",
+                            "overrideState": {
+                                "isHidden": "no"
+                            },
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 1,
+                            "destination": "Lane_1_Walls",
+                            "createCardId": "WTS021",
+                            "overrideState": {
+                                "isHidden": "no"
+                            },
+                            "waitForPlayerTurn": false
                         },
                         {
                             "count": 1,
                             "destination": "Lane_2_Walls",
-                            "createCardId": "WTS017, WTS018, WTS019, WTS020",
+                            "createCardId": "WTS020",
                             "overrideState": {
                                 "isHidden": "no"
                             },
-                            "waitForPlayerTurn": true
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 1,
+                            "destination": "Lane_2_Walls",
+                            "createCardId": "WTS019",
+                            "overrideState": {
+                                "isHidden": "no"
+                            },
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 1,
+                            "destination": "Lane_2_Walls",
+                            "createCardId": "WTS018",
+                            "overrideState": {
+                                "isHidden": "no"
+                            },
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 1,
+                            "destination": "Lane_2_Walls",
+                            "createCardId": "WTS017",
+                            "overrideState": {
+                                "isHidden": "no"
+                            },
+                            "waitForPlayerTurn": false
                         },
                         {
                             "count": 1,
                             "destination": "Lane_3_Walls",
-                            "createCardId": "WTS013, WTS014, WTS015, WTS016",
+                            "createCardId": "WTS016",
                             "overrideState": {
                                 "isHidden": "no"
                             },
-                            "waitForPlayerTurn": true
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 1,
+                            "destination": "Lane_3_Walls",
+                            "createCardId": "WTS015",
+                            "overrideState": {
+                                "isHidden": "no"
+                            },
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 1,
+                            "destination": "Lane_3_Walls",
+                            "createCardId": "WTS014",
+                            "overrideState": {
+                                "isHidden": "no"
+                            },
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 1,
+                            "destination": "Lane_3_Walls",
+                            "createCardId": "WTS013",
+                            "overrideState": {
+                                "isHidden": "no"
+                            },
+                            "waitForPlayerTurn": false
                         }
                     ]
                 }
