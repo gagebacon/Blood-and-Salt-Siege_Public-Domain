@@ -30,6 +30,18 @@
                         "players": 2
                     }
                 ]
+            },
+            {
+                "gameplay": "Tutorial",
+                "title": "Tutorial",
+                "deckRuleset": "PickandBanRules",
+                "legalityCode": "TUT",
+                "gameModes": [
+                    {
+                        "title": "Tutorial",
+                        "players": 2
+                    }
+                ]
             }
         ],
         "deckRulesets": {
@@ -258,6 +270,9 @@
                             "content": [
                                 {
                                     "section": "Intel_Zone"
+                                },
+                                {
+                                    "section": "Defuses_Zone"
                                 }
                             ]
                         },
@@ -315,9 +330,6 @@
                         {
                             "direction": "column",
                             "content": [
-                                {
-                                    "section": "Defuses_Zone"
-                                },
                                 {
                                     "section": "Casualty_Zone",
                                     "isSymetricalForOpponents": true,
@@ -678,6 +690,9 @@
                             "content": [
                                 {
                                     "section": "Intel_Zone"
+                                },
+                                {
+                                    "section": "Defuses_Zone"
                                 }
                             ]
                         },
@@ -735,9 +750,6 @@
                         {
                             "direction": "column",
                             "content": [
-                                {
-                                    "section": "Defuses_Zone"
-                                },
                                 {
                                     "section": "Casualty_Zone",
                                     "isSymetricalForOpponents": true,
@@ -1136,6 +1148,660 @@
                             "overrideState": {
                                 "isHidden": "no"
                             },
+                            "waitForPlayerTurn": false
+                        }
+                    ]
+                }
+            },
+            "defaultNotes": "You share 60 ticks for the round with your opponent. Actions at their resolution remove ticks from this pool. "
+        },
+        "Tutorial": {
+            "mulligan": {
+                "info": "Choose your loadout options after a snake-style Mercenary draft.",
+                "startingHandSize": 0
+            },
+            "newTurn": {
+                "drawOnStart": false,
+                "sharedTurn": true,
+                "drawPerTurn": 0,
+                "firstPlayerTokenName": "Initiative",
+                "turnOrder": "teamsSimultaneous"
+            },
+            "draggableTokens": [
+                {
+                    "id": "ArmorDmgCounter",
+                    "name": "Armor Damage Counter",
+                    "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/Armor%20Dmg%20Token.png"
+                },
+                {
+                    "id": "AbilityUseCounter",
+                    "name": "Ability Use Counter",
+                    "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/Ability%20Counter%20Token.png"
+                },
+                {
+                    "id": "TargetingCounterRed",
+                    "name": "Targeting Counter (Red)",
+                    "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/Targeting%20Tokens_1Red.png"
+                },
+                {
+                    "id": "TargetingCounterBlue",
+                    "name": "Targeting Counter (Blue)",
+                    "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/Targeting%20Tokens_2Blue.png"
+                },
+                {
+                    "id": "TargetingCounterGreen",
+                    "name": "Targeting Counter (Green)",
+                    "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/Targeting%20Tokens_3Green.png"
+                },
+                {
+                    "id": "TargetingCounterYellow",
+                    "name": "Targeting Counter (Yellow)",
+                    "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/Targeting%20Tokens_4Yellow.png"
+                },
+                {
+                    "id": "TargetingCounterPurple",
+                    "name": "Targeting Counter (Purple)",
+                    "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/Targeting%20Tokens_5Purple.png"
+                },
+                {
+                    "id": "TargetingCounterOrange",
+                    "name": "Targeting Counter (Orange)",
+                    "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/Targeting%20Tokens_6Orange.png"
+                }
+            ],
+            "countersStartingValues": [
+                60
+            ],
+            "tokens": [
+                {
+                    "name": "Initiative",
+                    "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/Initiative%20Token.png",
+                    "isUnique": true,
+                    "leavesAtEndOfTurn": false
+                },
+                {
+                    "name": "Gas Canister",
+                    "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/S22DToken_Gas%20Canister.png",
+                    "isUnique": false,
+                    "leavesAtEndOfTurn": false
+                },
+                {
+                    "name": "Brutus",
+                    "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/S22DToken_Brutus.png",
+                    "isUnique": true,
+                    "leavesAtEndOfTurn": false
+                },
+                {
+                    "name": "Defuse Card",
+                    "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/Objective_Defuse%20Card_Art%20Back.png",
+                    "isUnique": false,
+                    "leavesAtEndOfTurn": false
+                },
+                {
+                    "name": "Default Drone",
+                    "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/S22Intel_Drone_Back.png",
+                    "isUnique": false,
+                    "leavesAtEndOfTurn": false
+                },
+                {
+                    "name": "Default Camera",
+                    "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/S22Intel_Camera_Back.png",
+                    "isUnique": false,
+                    "leavesAtEndOfTurn": false
+                },
+                {
+                    "name": "Reinforced Wall",
+                    "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/S22Wall_Reinforced%20Wall_Front.png",
+                    "isUnique": false,
+                    "leavesAtEndOfTurn": false
+                },
+                {
+                    "name": "Soft Wall",
+                    "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/S22Wall_Soft%20Wall_Front.png",
+                    "isUnique": false,
+                    "leavesAtEndOfTurn": false
+                },
+                {
+                    "name": "Destroyed Wall",
+                    "image": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Card%20Gallery/S22Wall_Destroyed%20Wall_Back.png",
+                    "isUnique": false,
+                    "leavesAtEndOfTurn": false
+                }
+            ],
+            "sections": {
+                "sharedZone": {
+                    "height": 14,
+                    "layout": {
+                        "direction": "row",
+                        "content": [
+                            {
+                                "section": "Map",
+                                "style": {
+                                    "width": "1vh"
+                                }
+                            },
+                            {
+                                "section": "Lane_1_Walls",
+                                "style": {
+                                    "width": "33vh",
+                                    "marginLeft": "auto"
+                                }
+                            },
+                            {
+                                "section": "Lane_2_Walls",
+                                "style": {
+                                    "width": "33vh",
+                                    "alignment": "CENTER"
+                                }
+                            },
+                            {
+                                "section": "Lane_3_Walls",
+                                "style": {
+                                    "width": "33vh",
+                                    "alignment": "END",
+                                    "marginRight": "auto"
+                                }
+                            }
+                        ]
+                    }
+                },
+                "customSections": [
+                    "Stack",
+                    "Map",
+                    "Lane_1_Walls",
+                    "Lane_2_Walls",
+                    "Lane_3_Walls",
+                    "Intel_Zone",
+                    "Lane_1",
+                    "Lane_2",
+                    "Lane_3",
+                    "Defuses_Zone",
+                    "Initiative Slot",
+                    "Reaction_Slot_1",
+                    "Reaction_Slot_2",
+                    "Casualty_Pile"
+                ],
+                "layout": {
+                    "direction": "row",
+                    "isSymetricalForOpponents": true,
+                    "content": [
+                        {
+                            "direction": "column",
+                            "content": [
+                                {
+                                    "section": "Intel_Zone"
+                                },
+                                {
+                                    "section": "Defuses_Zone"
+                                }
+                            ]
+                        },
+                        {
+                            "direction": "column",
+                            "content": [
+                                {
+                                    "section": "Lane_1"
+                                },
+                                {
+                                    "section": "Initiative_Slot",
+                                    "alignment": "CENTER",
+                                    "style": {
+                                        "width": "22vh",
+                                        "marginLeft": "auto",
+                                        "marginRight": "auto"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "direction": "column",
+                            "content": [
+                                {
+                                    "section": "Lane_2"
+                                },
+                                {
+                                    "section": "Reaction_Slot_1",
+                                    "alignment": "CENTER",
+                                    "style": {
+                                        "width": "22vh",
+                                        "marginLeft": "auto",
+                                        "marginRight": "auto"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "direction": "column",
+                            "content": [
+                                {
+                                    "section": "Lane_3"
+                                },
+                                {
+                                    "section": "Reaction_Slot_2",
+                                    "alignment": "CENTER",
+                                    "style": {
+                                        "width": "22vh",
+                                        "marginLeft": "auto",
+                                        "marginRight": "auto"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "direction": "column",
+                            "content": [
+                                {
+                                    "section": "Casualty_Zone",
+                                    "isSymetricalForOpponents": true,
+                                    "style": {
+                                        "marginLeft": "auto",
+                                        "width": "80%"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "autoPlayFromHand": {
+                    "Mercenary": "Stack",
+                    "Asset": "Stack",
+                    "Map": "Stack",
+                    "Token": "Stack",
+                    "Wall": "Stack",
+                    "Reference_Card": "Stack",
+                    "Intel": "Intel_Zone",
+                    "Defuse_Card": "Defuses_Zone"
+                },
+                "autoPlayFromStack": {
+                    "Map": "Map",
+                    "Intel": "Intel_Zone",
+                    "Defuse_Card": "Defuses_Zone"
+                },
+                "sectionsDict": {
+                    "Stack": {
+                        "isDefaultSection": true,
+                        "title": "Stack",
+                        "isHidden": "no",
+                        "height": 40,
+                        "alignment": "NONE",
+                        "isHorizontalAllowed": true,
+                        "isGroupForbidden": true,
+                        "displayedTitle": "Stack"
+                    },
+                    "Intel_Zone": {
+                        "isDefaultSection": true,
+                        "title": "Intel_Zone",
+                        "isHidden": "no",
+                        "height": 13,
+                        "alignment": "START",
+                        "isHorizontalAllowed": true,
+                        "isGroupForbidden": true,
+                        "displayedTitle": "Intel Zone"
+                    },
+                    "Map": {
+                        "isDefaultSection": true,
+                        "title": "Map",
+                        "isHidden": "no",
+                        "height": 13,
+                        "alignment": "CENTER",
+                        "isHorizontalAllowed": true,
+                        "isHorizontal": true,
+                        "isGroupForbidden": true,
+                        "displayedTitle": "Map"
+                    },
+                    "Lane_1_Walls": {
+                        "title": "Lane_1_Walls",
+                        "isShared": true,
+                        "isHidden": "no",
+                        "height": 13,
+                        "alignment": "CENTER",
+                        "isHorizontalAllowed": true,
+                        "enterTapped": false,
+                        "displayedTitle": "Walls"
+                    },
+                    "Lane_2_Walls": {
+                        "title": "Lane_2_Walls",
+                        "isShared": true,
+                        "isHidden": "no",
+                        "height": 13,
+                        "alignment": "CENTER",
+                        "isHorizontalAllowed": true,
+                        "enterTapped": false,
+                        "displayedTitle": "Walls"
+                    },
+                    "Lane_3_Walls": {
+                        "title": "Lane_3_Walls",
+                        "isShared": true,
+                        "isHidden": "no",
+                        "height": 13,
+                        "alignment": "CENTER",
+                        "isHorizontalAllowed": true,
+                        "enterTapped": false,
+                        "displayedTitle": "Walls"
+                    },
+                    "Lane_1": {
+                        "title": "Lane_1",
+                        "isHidden": "no",
+                        "height": 17,
+                        "alignment": "CENTER",
+                        "isHorizontalAllowed": true,
+                        "enterTapped": false,
+                        "displayedTitle": "Lane 1"
+                    },
+                    "Lane_2": {
+                        "title": "Lane_2",
+                        "isHidden": "no",
+                        "height": 17,
+                        "alignment": "CENTER",
+                        "isHorizontalAllowed": true,
+                        "enterTapped": false,
+                        "displayedTitle": "Lane 2"
+                    },
+                    "Lane_3": {
+                        "title": "Lane_3",
+                        "isHidden": "no",
+                        "height": 17,
+                        "alignment": "CENTER",
+                        "isHorizontalAllowed": true,
+                        "enterTapped": false,
+                        "displayedTitle": "Lane 3"
+                    },
+                    "Defuses_Zone": {
+                        "isDefaultSection": true,
+                        "title": "Defuses_Zone",
+                        "isHidden": "no",
+                        "height": 13,
+                        "alignment": "START",
+                        "isHorizontalAllowed": true,
+                        "isGroupForbidden": true,
+                        "displayedTitle": "Defuses"
+                    },
+                    "Casualty_Zone": {
+                        "title": "Casualty_Zone",
+                        "isHidden": "no",
+                        "height": 13,
+                        "alignment": "START",
+                        "opponentAlignment": "START",
+                        "displayedTitle": "Casualty Zone",
+                        "noQuickActions": true,
+                        "keepTappedNewTurn": true,
+                        "enterTapped": true
+                    },
+                    "Initiative_Slot": {
+                        "title": "Initiative_Slot",
+                        "isHidden": "no",
+                        "height": 13,
+                        "alignment": "CENTER",
+                        "isHorizontalAllowed": true,
+                        "enterTapped": false,
+                        "displayedTitle": "Initiative Slot"
+                    },
+                    "Reaction_Slot_1": {
+                        "title": "Reaction_Slot_1",
+                        "isHidden": "no",
+                        "height": 13,
+                        "alignment": "CENTER",
+                        "isHorizontalAllowed": true,
+                        "enterTapped": false,
+                        "displayedTitle": "Reaction Slot"
+                    },
+                    "Reaction_Slot_2": {
+                        "title": "Reaction_Slot_2",
+                        "isHidden": "no",
+                        "height": 13,
+                        "alignment": "CENTER",
+                        "isHorizontalAllowed": true,
+                        "enterTapped": false,
+                        "displayedTitle": "Reaction Slot"
+                    },
+                    "Ticks": {
+                        "isHidden": "no",
+                        "height": 15,
+                        "alignment": "START"
+                    }
+                }
+            },
+            "beforeGameStart": {
+                "boardCardSelection": [],
+                "initialBoardSetup": {
+                    "0": [
+                        {
+                            "count": 1,
+                            "destination": "Lane_2",
+                            "createCardId": "TUT001",
+                            "overrideState": {
+                                "isHidden": "no"
+                            },
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 1,
+                            "destination": "Lane_3",
+                            "createCardId": "WTS002",
+                            "overrideState": {
+                                "isHidden": "no"
+                            },
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 1,
+                            "destination": "Lane_1",
+                            "createCardId": "TUT003",
+                            "overrideState": {
+                                "isHidden": "no"
+                            },
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 1,
+                            "destination": "Lane_3",
+                            "createCardId": "TUT004",
+                            "overrideState": {
+                                "isHidden": "no"
+                            },
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 1,
+                            "destination": "Lane_1",
+                            "createCardId": "TUT005",
+                            "overrideState": {
+                                "isHidden": "no"
+                            },
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "destination": "Hand",
+                            "createCardId": "WTS034",
+                            "count": 2,
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 1,
+                            "destination": "Hand",
+                            "createCardId": "WTS027",
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 1,
+                            "destination": "Hand",
+                            "createCardId": "WTS025",
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 1,
+                            "destination": "Hand",
+                            "createCardId": "WTS035",
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 1,
+                            "destination": "Hand",
+                            "createCardId": "WTS031",
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 1,
+                            "destination": "Hand",
+                            "createCardId": "WTS028",
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 1,
+                            "destination": "Hand",
+                            "createCardId": "WTS030",
+                            "waitForPlayerTurn": false
+                        }
+                    ],
+                    "1": [
+                        {
+                            "count": 1,
+                            "destination": "Lane_2",
+                            "createCardId": "TUT001",
+                            "overrideState": {
+                                "isHidden": "no"
+                            },
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 1,
+                            "destination": "Lane_3",
+                            "createCardId": "WTS002",
+                            "overrideState": {
+                                "isHidden": "no"
+                            },
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 1,
+                            "destination": "Lane_1",
+                            "createCardId": "TUT003",
+                            "overrideState": {
+                                "isHidden": "no"
+                            },
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 1,
+                            "destination": "Lane_3",
+                            "createCardId": "TUT004",
+                            "overrideState": {
+                                "isHidden": "no"
+                            },
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 1,
+                            "destination": "Lane_1",
+                            "createCardId": "TUT005",
+                            "overrideState": {
+                                "isHidden": "no"
+                            },
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 1,
+                            "destination": "Map",
+                            "createCardId": "TUT006",
+                            "overrideState": {
+                                "isHidden": "no"
+                            },
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 1,
+                            "destination": "Lane_1_Walls",
+                            "createCardId": "WTS044",
+                            "overrideState": {
+                                "isHidden": "no"
+                            },
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 1,
+                            "destination": "Lane_1_Walls",
+                            "createCardId": "WTS044",
+                            "overrideState": {
+                                "isHidden": "no"
+                            },
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 1,
+                            "destination": "Lane_2_Walls",
+                            "createCardId": "WTS045",
+                            "overrideState": {
+                                "isHidden": "no"
+                            },
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 1,
+                            "destination": "Lane_2_Walls",
+                            "createCardId": "WTS044",
+                            "overrideState": {
+                                "isHidden": "no"
+                            },
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 1,
+                            "destination": "Lane_3_Walls",
+                            "createCardId": "WTS044",
+                            "overrideState": {
+                                "isHidden": "no"
+                            },
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 1,
+                            "destination": "Lane_3_Walls",
+                            "createCardId": "WTS044",
+                            "overrideState": {
+                                "isHidden": "no"
+                            },
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "destination": "Hand",
+                            "createCardId": "WTS034",
+                            "count": 2,
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 1,
+                            "destination": "Hand",
+                            "createCardId": "WTS027",
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 1,
+                            "destination": "Hand",
+                            "createCardId": "WTS025",
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 1,
+                            "destination": "Hand",
+                            "createCardId": "WTS035",
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 1,
+                            "destination": "Hand",
+                            "createCardId": "WTS031",
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 1,
+                            "destination": "Hand",
+                            "createCardId": "WTS028",
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 1,
+                            "destination": "Hand",
+                            "createCardId": "WTS030",
                             "waitForPlayerTurn": false
                         }
                     ]

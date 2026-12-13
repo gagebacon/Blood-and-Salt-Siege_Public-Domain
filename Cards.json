@@ -1393,7 +1393,14 @@
     "unique": true,
     "bombsite": "Cockpit",
     "softwalls": 2,
-    "reinforcedwalls": 4
+    "reinforcedwalls": 4,
+    "tokens": [
+      "WTS044",
+      "WTS045"
+    ],
+    "_legal": {
+      "WTS": true
+    }
   },
   "WTS040": {
     "id": "WTS040",
@@ -1423,7 +1430,14 @@
     "unique": true,
     "bombsite": "Upper Deck",
     "softwalls": 3,
-    "reinforcedwalls": 3
+    "reinforcedwalls": 3,
+    "tokens": [
+      "WTS044",
+      "WTS045"
+    ],
+    "_legal": {
+      "WTS": true
+    }
   },
   "WTS041": {
     "id": "WTS041",
@@ -1453,7 +1467,14 @@
     "unique": true,
     "bombsite": "Warehouse",
     "softwalls": 3,
-    "reinforcedwalls": 3
+    "reinforcedwalls": 3,
+    "tokens": [
+      "WTS044",
+      "WTS045"
+    ],
+    "_legal": {
+      "WTS": true
+    }
   },
   "WTS042": {
     "id": "WTS042",
@@ -1483,7 +1504,14 @@
     "unique": true,
     "bombsite": "Boss's Office",
     "softwalls": 5,
-    "reinforcedwalls": 1
+    "reinforcedwalls": 1,
+    "tokens": [
+      "WTS044",
+      "WTS045"
+    ],
+    "_legal": {
+      "WTS": true
+    }
   },
   "WTS043": {
     "id": "WTS043",
@@ -1513,7 +1541,14 @@
     "unique": true,
     "bombsite": "Scarlet Room",
     "softwalls": 4,
-    "reinforcedwalls": 2
+    "reinforcedwalls": 2,
+    "tokens": [
+      "WTS044",
+      "WTS045"
+    ],
+    "_legal": {
+      "WTS": true
+    }
   },
   "WTS044": {
     "id": "WTS044",
