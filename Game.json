@@ -66,17 +66,9 @@
                 "general": {
                     "maxPerCard": 1,
                     "min": 0,
-                    "max": 24
+                    "max": 0
                 },
-                "categories": [
-                    {
-                        "category": "Mercenary",
-                        "max": 24,
-                        "min": 24,
-                        "ignoreTotalCount": true,
-                        "maxPerCard": 1
-                    }
-                ]
+                "categories": []
             }
         }
     },
@@ -513,8 +505,8 @@
         },
         "Pick-and-ban": {
             "mulligan": {
-                "info": "Choose your loadout options.",
-                "startingHandSize": 8
+                "info": "Choose your loadout options after a snake-style Mercenary draft.",
+                "startingHandSize": 0
             },
             "newTurn": {
                 "drawOnStart": false,
@@ -930,7 +922,7 @@
                     "0": [
                         {
                             "count": 1,
-                            "destination": "Lane_1_Walls",
+                            "destination": "Lane_1",
                             "createCardId": "WTS001",
                             "overrideState": {
                                 "isHidden": "no"
@@ -939,7 +931,7 @@
                         },
                         {
                             "count": 1,
-                            "destination": "Lane_1_Walls",
+                            "destination": "Lane_1",
                             "createCardId": "WTS002",
                             "overrideState": {
                                 "isHidden": "no"
@@ -948,7 +940,7 @@
                         },
                         {
                             "count": 1,
-                            "destination": "Lane_1_Walls",
+                            "destination": "Lane_1",
                             "createCardId": "WTS003",
                             "overrideState": {
                                 "isHidden": "no"
@@ -957,7 +949,7 @@
                         },
                         {
                             "count": 1,
-                            "destination": "Lane_1_Walls",
+                            "destination": "Lane_1",
                             "createCardId": "WTS004",
                             "overrideState": {
                                 "isHidden": "no"
@@ -966,7 +958,7 @@
                         },
                         {
                             "count": 1,
-                            "destination": "Lane_2_Walls",
+                            "destination": "Lane_2",
                             "createCardId": "WTS005",
                             "overrideState": {
                                 "isHidden": "no"
@@ -975,7 +967,7 @@
                         },
                         {
                             "count": 1,
-                            "destination": "Lane_2_Walls",
+                            "destination": "Lane_2",
                             "createCardId": "WTS006",
                             "overrideState": {
                                 "isHidden": "no"
@@ -984,7 +976,7 @@
                         },
                         {
                             "count": 1,
-                            "destination": "Lane_2_Walls",
+                            "destination": "Lane_2",
                             "createCardId": "WTS007",
                             "overrideState": {
                                 "isHidden": "no"
@@ -993,7 +985,7 @@
                         },
                         {
                             "count": 1,
-                            "destination": "Lane_2_Walls",
+                            "destination": "Lane_2",
                             "createCardId": "WTS008",
                             "overrideState": {
                                 "isHidden": "no"
@@ -1002,7 +994,7 @@
                         },
                         {
                             "count": 1,
-                            "destination": "Lane_3_Walls",
+                            "destination": "Lane_3",
                             "createCardId": "WTS009",
                             "overrideState": {
                                 "isHidden": "no"
@@ -1011,7 +1003,7 @@
                         },
                         {
                             "count": 1,
-                            "destination": "Lane_3_Walls",
+                            "destination": "Lane_3",
                             "createCardId": "WTS010",
                             "overrideState": {
                                 "isHidden": "no"
@@ -1020,7 +1012,7 @@
                         },
                         {
                             "count": 1,
-                            "destination": "Lane_3_Walls",
+                            "destination": "Lane_3",
                             "createCardId": "WTS011",
                             "overrideState": {
                                 "isHidden": "no"
@@ -1029,7 +1021,7 @@
                         },
                         {
                             "count": 1,
-                            "destination": "Lane_3_Walls",
+                            "destination": "Lane_3",
                             "createCardId": "WTS012",
                             "overrideState": {
                                 "isHidden": "no"
@@ -1040,7 +1032,7 @@
                     "1": [
                         {
                             "count": 1,
-                            "destination": "Lane_1_Walls",
+                            "destination": "Lane_1",
                             "createCardId": "WTS024",
                             "overrideState": {
                                 "isHidden": "no"
@@ -1049,7 +1041,7 @@
                         },
                         {
                             "count": 1,
-                            "destination": "Lane_1_Walls",
+                            "destination": "Lane_1",
                             "createCardId": "WTS023",
                             "overrideState": {
                                 "isHidden": "no"
@@ -1058,7 +1050,7 @@
                         },
                         {
                             "count": 1,
-                            "destination": "Lane_1_Walls",
+                            "destination": "Lane_1",
                             "createCardId": "WTS022",
                             "overrideState": {
                                 "isHidden": "no"
@@ -1067,7 +1059,7 @@
                         },
                         {
                             "count": 1,
-                            "destination": "Lane_1_Walls",
+                            "destination": "Lane_1",
                             "createCardId": "WTS021",
                             "overrideState": {
                                 "isHidden": "no"
@@ -1076,7 +1068,7 @@
                         },
                         {
                             "count": 1,
-                            "destination": "Lane_2_Walls",
+                            "destination": "Lane_2",
                             "createCardId": "WTS020",
                             "overrideState": {
                                 "isHidden": "no"
@@ -1085,7 +1077,7 @@
                         },
                         {
                             "count": 1,
-                            "destination": "Lane_2_Walls",
+                            "destination": "Lane_2",
                             "createCardId": "WTS019",
                             "overrideState": {
                                 "isHidden": "no"
@@ -1094,7 +1086,7 @@
                         },
                         {
                             "count": 1,
-                            "destination": "Lane_2_Walls",
+                            "destination": "Lane_2",
                             "createCardId": "WTS018",
                             "overrideState": {
                                 "isHidden": "no"
@@ -1103,7 +1095,7 @@
                         },
                         {
                             "count": 1,
-                            "destination": "Lane_2_Walls",
+                            "destination": "Lane_2",
                             "createCardId": "WTS017",
                             "overrideState": {
                                 "isHidden": "no"
@@ -1112,7 +1104,7 @@
                         },
                         {
                             "count": 1,
-                            "destination": "Lane_3_Walls",
+                            "destination": "Lane_3",
                             "createCardId": "WTS016",
                             "overrideState": {
                                 "isHidden": "no"
@@ -1121,7 +1113,7 @@
                         },
                         {
                             "count": 1,
-                            "destination": "Lane_3_Walls",
+                            "destination": "Lane_3",
                             "createCardId": "WTS015",
                             "overrideState": {
                                 "isHidden": "no"
@@ -1130,7 +1122,7 @@
                         },
                         {
                             "count": 1,
-                            "destination": "Lane_3_Walls",
+                            "destination": "Lane_3",
                             "createCardId": "WTS014",
                             "overrideState": {
                                 "isHidden": "no"
@@ -1139,7 +1131,7 @@
                         },
                         {
                             "count": 1,
-                            "destination": "Lane_3_Walls",
+                            "destination": "Lane_3",
                             "createCardId": "WTS013",
                             "overrideState": {
                                 "isHidden": "no"
