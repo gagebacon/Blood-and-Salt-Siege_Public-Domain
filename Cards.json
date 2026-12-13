@@ -945,7 +945,10 @@
     "unique": false,
     "preferred side": [
       "Defender"
-    ]
+    ],
+    "_legal": {
+      "WTS": true
+    }
   },
   "WTS026": {
     "id": "WTS026",
@@ -976,7 +979,10 @@
     "keywords": [
       "BULLETPROOF",
       "ELECTRONICS"
-    ]
+    ],
+    "_legal": {
+      "WTS": true
+    }
   },
   "WTS027": {
     "id": "WTS027",
@@ -1006,7 +1012,10 @@
     ],
     "keywords": [
       "PROTECTOR"
-    ]
+    ],
+    "_legal": {
+      "WTS": true
+    }
   },
   "WTS028": {
     "id": "WTS028",
@@ -1036,7 +1045,10 @@
     ],
     "keywords": [
       "EXPLOSIVES"
-    ]
+    ],
+    "_legal": {
+      "WTS": true
+    }
   },
   "WTS029": {
     "id": "WTS029",
@@ -1067,7 +1079,10 @@
     "keywords": [
       "BULLETPROOF",
       "PROTECTOR"
-    ]
+    ],
+    "_legal": {
+      "WTS": true
+    }
   },
   "WTS030": {
     "id": "WTS030",
@@ -1098,7 +1113,10 @@
     "keywords": [
       "EXPLOSIVES",
       "ELECTRONICS"
-    ]
+    ],
+    "_legal": {
+      "WTS": true
+    }
   },
   "WTS031": {
     "id": "WTS031",
@@ -1125,7 +1143,10 @@
     "unique": false,
     "preferred side": [
       "Defender"
-    ]
+    ],
+    "_legal": {
+      "WTS": true
+    }
   },
   "WTS032": {
     "id": "WTS032",
@@ -1152,7 +1173,10 @@
     "unique": false,
     "preferred side": [
       "Attacker"
-    ]
+    ],
+    "_legal": {
+      "WTS": true
+    }
   },
   "WTS033": {
     "id": "WTS033",
@@ -1179,7 +1203,10 @@
     "unique": false,
     "preferred side": [
       "Attacker"
-    ]
+    ],
+    "_legal": {
+      "WTS": true
+    }
   },
   "WTS034": {
     "id": "WTS034",
@@ -1210,7 +1237,10 @@
     "keywords": [
       "EXPLOSIVES",
       "ELECTRONICS"
-    ]
+    ],
+    "_legal": {
+      "WTS": true
+    }
   },
   "WTS035": {
     "id": "WTS035",
@@ -1237,7 +1267,10 @@
     "unique": false,
     "preferred side": [
       "Attacker"
-    ]
+    ],
+    "_legal": {
+      "WTS": true
+    }
   },
   "WTS036": {
     "id": "WTS036",
@@ -1267,7 +1300,10 @@
     ],
     "keywords": [
       "EXPLOSIVES"
-    ]
+    ],
+    "_legal": {
+      "WTS": true
+    }
   },
   "WTS037": {
     "id": "WTS037",
@@ -1294,7 +1330,10 @@
     "unique": false,
     "preferred side": [
       "Attacker"
-    ]
+    ],
+    "_legal": {
+      "WTS": true
+    }
   },
   "WTS038": {
     "id": "WTS038",
@@ -1321,7 +1360,10 @@
     "unique": false,
     "preferred side": [
       "Attacker"
-    ]
+    ],
+    "_legal": {
+      "WTS": true
+    }
   },
   "WTS039": {
     "id": "WTS039",
