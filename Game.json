@@ -752,7 +752,7 @@
                 },
                 "autoPlayFromHand": {
                     "Mercenary": "Stack",
-                    "Asset": "Stack",
+                    "Asset": "Hand",
                     "Map": "Stack",
                     "Token": "Stack",
                     "Wall": "Stack",
