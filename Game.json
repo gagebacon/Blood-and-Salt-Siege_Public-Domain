@@ -503,6 +503,9 @@
                         "enterTapped": false,
                         "displayedTitle": "Reaction Slot"
                     }
+                },
+                "tokenForbiddenSections": {
+                    "Hand": false
                 }
             },
             "beforeGameStart": {

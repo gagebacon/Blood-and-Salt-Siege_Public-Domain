@@ -946,7 +946,6 @@
     "preferred side": [
       "Defender"
     ],
-    "OverrideTokensForbiddenSections": true,
     "_legal": {
       "WTS": true
     }
@@ -981,7 +980,6 @@
       "BULLETPROOF",
       "ELECTRONICS"
     ],
-    "OverrideTokensForbiddenSections": true,
     "_legal": {
       "WTS": true
     }
@@ -1015,7 +1013,6 @@
     "keywords": [
       "PROTECTOR"
     ],
-    "OverrideTokensForbiddenSections": true,
     "_legal": {
       "WTS": true
     }
@@ -1049,7 +1046,6 @@
     "keywords": [
       "EXPLOSIVES"
     ],
-    "OverrideTokensForbiddenSections": true,
     "_legal": {
       "WTS": true
     }
@@ -1084,7 +1080,6 @@
       "BULLETPROOF",
       "PROTECTOR"
     ],
-    "OverrideTokensForbiddenSections": true,
     "_legal": {
       "WTS": true
     }
@@ -1119,7 +1114,6 @@
       "EXPLOSIVES",
       "ELECTRONICS"
     ],
-    "OverrideTokensForbiddenSections": true,
     "_legal": {
       "WTS": true
     }
@@ -1150,7 +1144,6 @@
     "preferred side": [
       "Defender"
     ],
-    "OverrideTokensForbiddenSections": true,
     "_legal": {
       "WTS": true
     }
@@ -1181,7 +1174,6 @@
     "preferred side": [
       "Attacker"
     ],
-    "OverrideTokensForbiddenSections": true,
     "_legal": {
       "WTS": true
     }
@@ -1212,7 +1204,6 @@
     "preferred side": [
       "Attacker"
     ],
-    "OverrideTokensForbiddenSections": true,
     "_legal": {
       "WTS": true
     }
@@ -1247,7 +1238,6 @@
       "EXPLOSIVES",
       "ELECTRONICS"
     ],
-    "OverrideTokensForbiddenSections": true,
     "_legal": {
       "WTS": true
     }
@@ -1278,7 +1268,6 @@
     "preferred side": [
       "Attacker"
     ],
-    "OverrideTokensForbiddenSections": true,
     "_legal": {
       "WTS": true
     }
@@ -1312,7 +1301,6 @@
     "keywords": [
       "EXPLOSIVES"
     ],
-    "OverrideTokensForbiddenSections": true,
     "_legal": {
       "WTS": true
     }
@@ -1343,7 +1331,6 @@
     "preferred side": [
       "Attacker"
     ],
-    "OverrideTokensForbiddenSections": true,
     "_legal": {
       "WTS": true
     }
@@ -1374,7 +1361,6 @@
     "preferred side": [
       "Attacker"
     ],
-    "OverrideTokensForbiddenSections": true,
     "_legal": {
       "WTS": true
     }
