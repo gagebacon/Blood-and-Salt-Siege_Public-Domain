@@ -79,16 +79,10 @@
             "PickandBanRules": {
                 "general": {
                     "maxPerCard": 1,
-                    "min": 6,
-                    "max": 6
+                    "min": 5,
+                    "max": 5
                 },
                 "categories": [
-                    {
-                        "category": "Reference Card",
-                        "min": 1,
-                        "max": 1,
-                        "maxPerCard": 1
-                    },
                     {
                         "category": "Map",
                         "max": 1,
@@ -529,7 +523,48 @@
                         "unselectedDestination": "Sideboard"
                     }
                 ],
-                "initialBoardSetup": []
+                "initialBoardSetup": {
+                    "0": [
+                        {
+                            "count": 3,
+                            "destination": "Intel_Zone",
+                            "createCardId": "WTS046",
+                            "overrideState": {
+                                "isHidden": "no"
+                            },
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 3,
+                            "destination": "Defuses_Zone",
+                            "createCardId": "WTS048",
+                            "overrideState": {
+                                "isHidden": "no"
+                            },
+                            "waitForPlayerTurn": false
+                        }
+                    ],
+                    "1": [
+                        {
+                            "count": 3,
+                            "destination": "Intel_Zone",
+                            "createCardId": "WTS047",
+                            "overrideState": {
+                                "isHidden": "no"
+                            },
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 3,
+                            "destination": "Defuses_Zone",
+                            "createCardId": "WTS048",
+                            "overrideState": {
+                                "isHidden": "no"
+                            },
+                            "waitForPlayerTurn": false
+                        }
+                    ]
+                }
             },
             "defaultNotes": "You share 60 ticks for the round with your opponent. Actions at their resolution remove ticks from this pool. "
         },
@@ -1057,6 +1092,24 @@
                                 "isHidden": "no"
                             },
                             "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 3,
+                            "destination": "Intel_Zone",
+                            "createCardId": "WTS046",
+                            "overrideState": {
+                                "isHidden": "no"
+                            },
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 3,
+                            "destination": "Defuses_Zone",
+                            "createCardId": "WTS048",
+                            "overrideState": {
+                                "isHidden": "no"
+                            },
+                            "waitForPlayerTurn": false
                         }
                     ],
                     "1": [
@@ -1163,6 +1216,24 @@
                             "count": 1,
                             "destination": "Lane_3",
                             "createCardId": "WTS013",
+                            "overrideState": {
+                                "isHidden": "no"
+                            },
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 3,
+                            "destination": "Intel_Zone",
+                            "createCardId": "WTS047",
+                            "overrideState": {
+                                "isHidden": "no"
+                            },
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 3,
+                            "destination": "Defuses_Zone",
+                            "createCardId": "WTS048",
                             "overrideState": {
                                 "isHidden": "no"
                             },
@@ -1580,7 +1651,6 @@
                 }
             },
             "beforeGameStart": {
-                "boardCardSelection": [],
                 "initialBoardSetup": {
                     "0": [
                         {
@@ -1668,6 +1738,24 @@
                             "count": 1,
                             "destination": "Hand",
                             "createCardId": "WTS030",
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 3,
+                            "destination": "Intel_Zone",
+                            "createCardId": "WTS046",
+                            "overrideState": {
+                                "isHidden": "no"
+                            },
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 3,
+                            "destination": "Defuses_Zone",
+                            "createCardId": "WTS048",
+                            "overrideState": {
+                                "isHidden": "no"
+                            },
                             "waitForPlayerTurn": false
                         }
                     ],
@@ -1821,15 +1909,30 @@
                             "destination": "Hand",
                             "createCardId": "WTS030",
                             "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 3,
+                            "destination": "Intel_Zone",
+                            "createCardId": "WTS047",
+                            "overrideState": {
+                                "isHidden": "no"
+                            },
+                            "waitForPlayerTurn": false
+                        },
+                        {
+                            "count": 3,
+                            "destination": "Defuses_Zone",
+                            "createCardId": "WTS048",
+                            "overrideState": {
+                                "isHidden": "no"
+                            },
+                            "waitForPlayerTurn": false
                         }
                     ]
                 }
             },
             "defaultNotes": "You share 60 ticks for the round with your opponent. Actions at their resolution remove ticks from this pool. "
         }
-    },
-    "defaultResources": {
-        "decksUrl": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Decks.json"
     },
     "cards": {
         "dataUrl": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Cards.json",
@@ -1839,7 +1942,7 @@
             "Mercenaries": "https://raw.githubusercontent.com/gagebacon/Blood-and-Salt-Siege_Public-Domain/286ad5252489569cd5664e82f8cd3089a11aa29c/Card%20Gallery/__Card%20Back_Mercenaries.png"
         }
     },
-    "defaultRessources": {
+    "defaultResources": {
         "decksUrl": "https://raw.githubusercontent.com/gagebacon/Blood-and-Salt-Siege_Public-Domain/refs/heads/main/Decks.json"
     },
     "menuBackgroundImage": "https://raw.githubusercontent.com/gagebacon/Blood-and-Salt-Siege_Public-Domain/286ad5252489569cd5664e82f8cd3089a11aa29c/Card%20Gallery/Operation%20Iron%20Bayou.png"
