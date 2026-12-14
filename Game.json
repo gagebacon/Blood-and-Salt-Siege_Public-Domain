@@ -1051,16 +1051,6 @@
                                 "isHidden": "no"
                             },
                             "waitForPlayerTurn": false
-                        },
-                        {
-                            "shuffle": "Sideboard",
-                            "drawFromTop": "Sideboard",
-                            "count": 1,
-                            "destination": "Map",
-                            "overrideState": {
-                                "isHidden": "no"
-                            },
-                            "waitForPlayerTurn": false
                         }
                     ],
                     "1": [
