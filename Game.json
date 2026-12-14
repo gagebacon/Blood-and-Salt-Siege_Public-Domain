@@ -48,20 +48,15 @@
         "deckRulesets": {
             "ConstructedRules": {
                 "general": {
-                    "min": 10,
-                    "max": 10,
-                    "maxPerCard": 1
+                    "maxPerCard": 1,
+                    "min": 8,
+                    "max": 8
                 },
                 "categories": [
                     {
                         "category": "Mercenary",
                         "min": 8,
                         "max": 8
-                    },
-                    {
-                        "category": "Map",
-                        "min": 2,
-                        "max": 2
                     }
                 ]
             },
@@ -85,19 +80,22 @@
     "gameplay": {
         "SearchandDestroy": {
             "mulligan": {
-                "mulliganCycle": {
-                    "selectionRange": {
-                        "min": 5,
-                        "max": 5
-                    }
-                },
                 "triggeredByButton": false,
                 "startingHandSize": 8,
-                "mulliganCount": {
-                    "min": 3,
-                    "max": 3
+                "mulliganCycle": {
+                    "info": "Choose 5 Mercs to bring to the round.",
+                    "keepCardsOrder": true,
+                    "selectionRange": {
+                        "min": 3,
+                        "max": 3
+                    },
+                    "steps": [
+                        "toBottom"
+                    ]
                 },
-                "info": "Choose 5 Mercs to bring to the round."
+                "mulliganCount": {
+                    "max": 0
+                }
             },
             "newTurn": {
                 "drawOnStart": false,
