@@ -1054,7 +1054,6 @@
                         },
                         {
                             "drawFromTop": "Sideboard",
-                            "randomize": true,
                             "count": 1,
                             "destination": "Map",
                             "overrideState": {
