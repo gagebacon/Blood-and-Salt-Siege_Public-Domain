@@ -18,7 +18,8 @@
                         "players": 2,
                         "title": "Constructed"
                     }
-                ]
+                ],
+                "legalityCode": "WTS"
             },
             {
                 "title": "Pick-and-ban",
@@ -29,13 +30,13 @@
                         "title": "Pick-and-ban",
                         "players": 2
                     }
-                ]
+                ],
+                "legalityCode": "WTS"
             },
             {
                 "gameplay": "Tutorial",
                 "title": "Tutorial",
                 "deckRuleset": "PickandBanRules",
-                "legalityCode": "TUT",
                 "gameModes": [
                     {
                         "title": "Tutorial",
@@ -47,40 +48,48 @@
         "deckRulesets": {
             "ConstructedRules": {
                 "general": {
-                    "min": 15,
-                    "max": 18,
-                    "maxPerCard": 8
+                    "max": 24,
+                    "min": 24
                 },
                 "categories": [
                     {
                         "category": "Mercenary",
-                        "min": 5,
-                        "max": 5
-                    },
-                    {
-                        "category": "Asset",
+                        "maxPerCard": 1,
                         "min": 8,
                         "max": 8
                     },
                     {
-                        "category": "Map",
-                        "min": 2,
-                        "max": 2
+                        "category": "Asset",
+                        "min": 16,
+                        "max": 16
                     },
                     {
-                        "category": "Sideboard",
-                        "min": 11,
-                        "max": 11
+                        "category": "Map",
+                        "min": 2,
+                        "max": 2,
+                        "ignoreTotalCount": true,
+                        "maxPerCard": 1
+                    },
+                    {
+                        "ignoreTotalCount": true,
+                        "category": "Sideboard"
                     }
                 ]
             },
             "PickandBanRules": {
                 "general": {
-                    "maxPerCard": 1,
-                    "min": 0,
-                    "max": 0
+                    "min": 1,
+                    "max": 1,
+                    "maxPerCard": 1
                 },
-                "categories": []
+                "categories": [
+                    {
+                        "category": "Reference Cards",
+                        "min": 1,
+                        "max": 1,
+                        "maxPerCard": 1
+                    }
+                ]
             }
         }
     },
