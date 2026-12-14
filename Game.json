@@ -1053,7 +1053,7 @@
                             "waitForPlayerTurn": false
                         },
                         {
-                            "drawFromTop": "Sideboard",
+                            "drawRandom": "Sideboard",
                             "count": 1,
                             "destination": "Map",
                             "overrideState": {
