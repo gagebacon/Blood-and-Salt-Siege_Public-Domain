@@ -78,15 +78,21 @@
             },
             "PickandBanRules": {
                 "general": {
-                    "min": 1,
-                    "max": 1,
-                    "maxPerCard": 1
+                    "maxPerCard": 1,
+                    "min": 6,
+                    "max": 6
                 },
                 "categories": [
                     {
-                        "category": "Reference Cards",
+                        "category": "Reference Card",
                         "min": 1,
                         "max": 1,
+                        "maxPerCard": 1
+                    },
+                    {
+                        "category": "Map",
+                        "max": 1,
+                        "min": 5,
                         "maxPerCard": 1
                     }
                 ]
