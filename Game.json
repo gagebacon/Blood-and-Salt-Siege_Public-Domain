@@ -48,31 +48,20 @@
         "deckRulesets": {
             "ConstructedRules": {
                 "general": {
-                    "max": 24,
-                    "min": 24
+                    "min": 10,
+                    "max": 10,
+                    "maxPerCard": 1
                 },
                 "categories": [
                     {
                         "category": "Mercenary",
-                        "maxPerCard": 1,
                         "min": 8,
                         "max": 8
                     },
                     {
-                        "category": "Asset",
-                        "min": 16,
-                        "max": 16
-                    },
-                    {
                         "category": "Map",
                         "min": 2,
-                        "max": 2,
-                        "ignoreTotalCount": true,
-                        "maxPerCard": 1
-                    },
-                    {
-                        "ignoreTotalCount": true,
-                        "category": "Sideboard"
+                        "max": 2
                     }
                 ]
             },
@@ -517,9 +506,9 @@
                         "unselectedDestination": "Sideboard"
                     },
                     {
-                        "category": "Assets",
-                        "min": 8,
-                        "max": 8,
+                        "category": "Map",
+                        "max": 1,
+                        "min": 0,
                         "unselectedDestination": "Sideboard"
                     }
                 ],
